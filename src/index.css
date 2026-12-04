@@ -9,15 +9,71 @@
   --color-brand-light: #F1F5FA;
 }
 
-body {
-  font-family: var(--font-sans);
-  color: #0f172a;
-  background-color: #FFFFFF;
+@layer base {
+  :root {
+    --prose-line-height: 1.68;
+    --prose-gap: 1rem;
+    --prose-block-gap: 1.75rem;
+    --prose-heading-gap: 0.75rem;
+    --prose-callout-heading-gap: 0.5rem;
+  }
+
+  @media (min-width: 640px) {
+    :root {
+      --prose-gap: 1.125rem;
+      --prose-block-gap: 2rem;
+    }
+  }
+
+  body {
+    font-family: var(--font-sans);
+    color: #0f172a;
+    background-color: #FFFFFF;
+  }
+
+  h1, h2, h3, h4, .font-heading {
+    font-family: var(--font-heading);
+    letter-spacing: 0.02em;
+  }
 }
 
-h1, h2, h3, h4, .font-heading {
-  font-family: var(--font-heading);
-  letter-spacing: 0.02em;
+@layer components {
+  .prose-copy {
+    line-height: var(--prose-line-height);
+    margin: 0;
+  }
+
+  .prose-flow {
+    display: flex;
+    flex-direction: column;
+    row-gap: var(--prose-gap);
+  }
+
+  .prose-flow > p {
+    margin: 0;
+    line-height: var(--prose-line-height);
+  }
+
+  .prose-flow > h3,
+  .prose-flow > h4 {
+    margin: 0;
+  }
+
+  .prose-gap-bottom {
+    margin-bottom: var(--prose-gap);
+  }
+
+  .prose-block-gap {
+    margin-bottom: var(--prose-block-gap);
+  }
+
+  .prose-heading-gap {
+    margin-bottom: var(--prose-heading-gap);
+  }
+
+  .prose-callout-heading-gap {
+    margin-bottom: var(--prose-callout-heading-gap);
+  }
 }
 
 @keyframes sportEmojiFloat1 {

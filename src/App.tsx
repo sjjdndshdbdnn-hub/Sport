@@ -241,7 +241,7 @@ export default function App() {
                     BUILD
                   </span>
                   <span className="inline-block pr-[0.08em] bg-clip-text text-transparent bg-[linear-gradient(110deg,#1746A2_20%,#4778D4_42%,#8FB8FF_50%,#4778D4_58%,#1746A2_80%)] animate-hero-shine">
-                    THE
+                    YOUR
                   </span>
                   <span className="inline-block pr-[0.1em] bg-clip-text text-transparent bg-[linear-gradient(110deg,#FF5238_20%,#FF735E_42%,#FFD2CA_50%,#FF735E_58%,#FF5238_80%)] animate-hero-shine">
                     MIND
@@ -256,7 +256,7 @@ export default function App() {
                     RACE
                   </span>
                   <span className="inline-block pr-[0.08em] bg-clip-text text-transparent bg-[linear-gradient(110deg,#1746A2_20%,#4778D4_42%,#8FB8FF_50%,#4778D4_58%,#1746A2_80%)] animate-hero-shine">
-                    THE
+                    YOUR
                   </span>
                   <span className="inline-block pr-[0.1em] bg-clip-text text-transparent bg-[linear-gradient(110deg,#FF5238_20%,#FF735E_42%,#FFD2CA_50%,#FF735E_58%,#FF5238_80%)] animate-hero-shine">
                     PERFORMANCE
@@ -264,7 +264,7 @@ export default function App() {
                 </span>
               </h1>
 
-              <p className="text-lg text-slate-600 max-w-xl mb-8 leading-relaxed font-normal">
+              <p className="prose-copy text-lg text-slate-600 max-w-xl prose-block-gap font-normal">
                 Physical training prepares the body, but mental training prepares the athlete to make the most of every opportunity. Discover peak composure, unwavering confidence, and elite resilience under pressure.
               </p>
 
@@ -355,11 +355,11 @@ export default function App() {
                 </h2>
               </div>
 
-              <div className="space-y-4 text-slate-700 text-base sm:text-lg leading-relaxed">
-                <p>
+              <div className="prose-flow prose-block-gap text-slate-700 text-base sm:text-lg">
+                <p className="text-slate-600 text-sm sm:text-base">
                   "I believe that every great performance begins with a strong mind. Behind every athlete's physical strength, skill and determination lies a powerful mental dimension that often makes the difference between participation and excellence.
                 </p>
-                <p>
+                <p className="text-slate-600 text-sm sm:text-base">
                   As a Sports Psychologist and Founder, my vision is to create an environment where athletes are empowered to understand their minds, develop mental resilience and discover the confidence to perform at their fullest potential.
                 </p>
                 <p className="text-slate-600 text-sm sm:text-base">
@@ -377,17 +377,17 @@ export default function App() {
                 <p className="text-slate-600 text-sm sm:text-base">
                   Beyond individual athlete development, I have also conducted group sessions for parents and coaches across Goa, emphasising the importance of mental well-being, positive sporting environments and the role of support systems in an athlete's development.
                 </p>
-                <p className="font-medium text-[#1746A2] pt-2">
+                <p className="font-medium text-[#1746A2]">
                   My philosophy is simple: physical training prepares the body, but mental training prepares the athlete to make the most of every opportunity.
                 </p>
               </div>
 
               {/* Closing statement box */}
-              <div className="mt-8 p-6 rounded-2xl bg-[#F1F5FA] border-l-4 border-[#FF735E]">
-                <p className="font-heading font-bold text-xl text-[#1746A2] mb-1">
+              <div className="p-6 rounded-2xl bg-[#F1F5FA] border-l-4 border-[#FF735E]">
+                <p className="font-heading font-bold text-xl text-[#1746A2] prose-callout-heading-gap">
                   Build Your Mind to Race Your Performance.
                 </p>
-                <p className="text-sm text-slate-600">
+                <p className="prose-copy text-sm text-slate-600">
                   Because when the mind is prepared, confidence grows, challenges become opportunities and performance finds its true potential. Building Stronger Minds. Creating Better Performances.
                 </p>
               </div>
@@ -570,7 +570,7 @@ export default function App() {
                         </h2>
                       </div>
 
-                      <div className="space-y-4 text-slate-700 text-base leading-relaxed mb-8">
+                      <div className="prose-flow prose-block-gap text-slate-700 text-base">
                         <p>
                           "Every athlete has a parent who dreams, encourages, sacrifices and hopes to see their child succeed. But have you ever wondered what goes on in your child's mind while they pursue their sporting dreams?
                         </p>
@@ -585,15 +585,15 @@ export default function App() {
                         </p>
                       </div>
 
-                      <h3 className="font-sans font-normal text-base leading-relaxed tracking-normal text-slate-600 mb-4">
+                      <h3 className="prose-copy font-sans font-normal tracking-normal text-slate-600 text-base prose-heading-gap">
                         Why Does Your Child Need a Sports Psychologist?
                       </h3>
-                      <p className="text-slate-600 text-sm mb-6">
+                      <p className="prose-copy text-slate-600 text-sm prose-block-gap">
                         A sports psychologist helps young athletes develop the mental skills required to perform at their best while maintaining a healthy relationship with sport.
                       </p>
 
                       {/* Icon-based bullet points grid */}
-                      <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-8">
+                      <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 prose-block-gap">
                         {[
                           "Build Confidence",
                           "Manage Performance Pressure",
@@ -612,7 +612,7 @@ export default function App() {
                         ))}
                       </div>
 
-                      <div className="space-y-4 text-slate-700 text-base leading-relaxed mb-8">
+                      <div className="prose-flow prose-block-gap text-slate-700 text-base">
                         <p>
                           Your Role as a Parent Matters!
                         </p>
@@ -622,8 +622,8 @@ export default function App() {
                       </div>
 
                       {/* Highlight Statement */}
-                      <div className="p-6 rounded-2xl bg-white border border-slate-200 shadow-md mb-8">
-                        <p className="font-heading font-semibold text-lg text-[#1746A2] italic">
+                      <div className="p-6 rounded-2xl bg-white border border-slate-200 shadow-md prose-block-gap">
+                        <p className="prose-copy font-heading font-semibold text-lg text-[#1746A2] italic">
                           "Dear Parents, give your child the mental advantage. Let us work together to strengthen their sporting journey."
                         </p>
                       </div>
@@ -752,7 +752,7 @@ export default function App() {
                         Great Coaching Builds Skills. Great Mental Preparation Builds Champions.
                       </h3>
 
-                      <div className="space-y-4 text-slate-700 text-base leading-relaxed mb-8">
+                      <div className="prose-flow prose-block-gap text-slate-700 text-base">
                         <p>
                           As a coach, you invest countless hours in developing an athlete's technique, physical fitness, discipline and tactical abilities. But have you ever wondered what happens when an athlete has all the physical skills but struggles to deliver during competition?
                         </p>
@@ -780,7 +780,7 @@ export default function App() {
                       </div>
 
                       {/* Core Psychological Skills Grid */}
-                      <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-8">
+                      <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 prose-block-gap">
                         {[
                           "Improve Focus and Concentration",
                           "Build Confidence and Self-Belief",
@@ -798,17 +798,17 @@ export default function App() {
                         ))}
                       </div>
 
-                      <div className="space-y-4 text-slate-700 text-base leading-relaxed mb-6">
+                      <div className="prose-flow prose-block-gap text-slate-700 text-base">
                         <p>
                           As a sports psychologist, I believe that coaches and sports psychologists can work together to create an environment where athletes feel supported both physically and psychologically.
                         </p>
-                        <p className="pt-2">
+                        <p>
                           My role is to complement your coaching efforts by:
                         </p>
                       </div>
 
                       {/* Complementing Coaching Efforts List */}
-                      <div className="space-y-3 mb-8">
+                      <div className="space-y-3 prose-block-gap">
                         {[
                           "Understanding the psychological demands of your sport.",
                           "Identifying the mental challenges affecting your athletes.",
@@ -827,7 +827,7 @@ export default function App() {
                         ))}
                       </div>
 
-                      <div className="space-y-4 text-slate-700 text-base leading-relaxed mb-8">
+                      <div className="prose-flow prose-block-gap text-slate-700 text-base">
                         <p className="p-5 rounded-2xl bg-[#F1F5FA] border-l-4 border-[#1746A2] font-medium text-[#1746A2]">
                           You develop the athlete's sporting abilities. I help strengthen the psychological skills that support those abilities. Together, we work towards holistic athlete development.
                         </p>
@@ -964,6 +964,22 @@ export default function App() {
                     
                     {/* Left Photo Column */}
                     <div className="lg:col-span-5 order-2 lg:order-1 lg:sticky lg:top-28">
+                      <div
+                        aria-hidden="true"
+                        className="pointer-events-none select-none flex items-center justify-start pl-4 sm:pl-6 mb-5"
+                      >
+                        <span
+                          role="presentation"
+                          style={{
+                            animationDuration: '3.9s',
+                            animationDelay: '-0.3s',
+                            filter: 'saturate(1.35) brightness(1.15) drop-shadow(0 0 12px rgba(59, 130, 246, 0.65))',
+                          }}
+                          className="text-3xl sm:text-4xl lg:text-[42px] animate-sport-emoji-1 inline-block leading-none"
+                        >
+                          🏃
+                        </span>
+                      </div>
                       <div className="relative rounded-2xl overflow-hidden shadow-2xl border border-slate-200">
                         <img 
                           src="/assets/aistudio/1796204573886_5baf3aeb.png" 
@@ -990,26 +1006,10 @@ export default function App() {
                         Train Your Mind. Elevate Your Performance.
                       </h3>
 
-                      <div className="space-y-4 text-slate-700 text-base leading-relaxed mb-8">
+                      <div className="prose-flow prose-block-gap text-slate-700 text-base">
                         <p className="font-medium text-[#1746A2]">
                           Your greatest competition is not always the opponent standing across from you. Sometimes, it is the battle within your own mind.
                         </p>
-                        <div
-                          aria-hidden="true"
-                          className="pointer-events-none select-none flex items-center justify-end pr-4 sm:pr-8 py-1"
-                        >
-                          <span
-                            role="presentation"
-                            style={{
-                              animationDuration: '3.9s',
-                              animationDelay: '-0.3s',
-                              filter: 'saturate(1.35) brightness(1.15) drop-shadow(0 0 12px rgba(59, 130, 246, 0.65))',
-                            }}
-                            className="text-3xl sm:text-4xl lg:text-[42px] animate-sport-emoji-1 inline-block leading-none"
-                          >
-                            🏃
-                          </span>
-                        </div>
                         <p>
                           As a sports psychologist, I am here to help you understand, develop and strengthen the mental skills required to perform at your best. Whether you are an aspiring athlete, an experienced competitor or an elite sportsperson, developing a strong mindset can make a meaningful difference to your sporting journey.
                         </p>
@@ -1018,18 +1018,18 @@ export default function App() {
                         </p>
                       </div>
 
-                      <div className="mb-8">
-                        <h4 className="text-2xl font-heading font-semibold text-slate-700 mb-3">
+                      <div className="prose-gap-bottom">
+                        <h4 className="text-2xl font-heading font-semibold text-slate-700 prose-heading-gap">
                           How I Can Help You
                         </h4>
-                        <p className="text-slate-700 text-base leading-relaxed">
+                        <p className="prose-copy text-slate-700 text-base">
                           Whether you are beginning your sporting journey, competing at the state or national level, or striving to reach the highest level of your sport, psychological skills can help you perform closer to your potential.
                         </p>
                       </div>
 
                       <div
                         aria-hidden="true"
-                        className="pointer-events-none select-none flex items-center justify-start pl-4 sm:pl-8 mb-6"
+                        className="pointer-events-none select-none flex items-center justify-start pl-4 sm:pl-8 prose-gap-bottom"
                       >
                         <span
                           role="presentation"
@@ -1044,43 +1044,45 @@ export default function App() {
                         </span>
                       </div>
 
-                      <div className="mb-8 space-y-4 text-slate-700 text-base leading-relaxed">
-                        <h4 className="text-2xl font-heading font-semibold text-slate-700">
+                      <div className="prose-block-gap">
+                        <h4 className="text-2xl font-heading font-semibold text-slate-700 prose-heading-gap">
                           Your Mind Is Your Greatest Sporting Asset
                         </h4>
-                        <p>
-                          Every athlete trains their body to become stronger, faster and better. But how much time do you dedicate to training your mind?
-                        </p>
-                        <p>
-                          Mental skills, just like physical skills, can be developed through consistent practice, awareness and the right guidance. Sports psychology provides you with the tools to understand your thoughts, manage your emotions and approach challenges with greater confidence and clarity.
-                        </p>
-                        <div
-                          aria-hidden="true"
-                          className="pointer-events-none select-none flex items-center justify-end pr-4 sm:pr-8 py-1"
-                        >
-                          <span
-                            role="presentation"
-                            style={{
-                              animationDuration: '4.7s',
-                              animationDelay: '-2.2s',
-                              filter: 'saturate(1.35) brightness(1.15) drop-shadow(0 0 12px rgba(14, 165, 233, 0.68))',
-                            }}
-                            className="text-3xl sm:text-4xl lg:text-[42px] animate-sport-emoji-3 inline-block leading-none"
+                        <div className="prose-flow text-slate-700 text-base">
+                          <p>
+                            Every athlete trains their body to become stronger, faster and better. But how much time do you dedicate to training your mind?
+                          </p>
+                          <p>
+                            Mental skills, just like physical skills, can be developed through consistent practice, awareness and the right guidance. Sports psychology provides you with the tools to understand your thoughts, manage your emotions and approach challenges with greater confidence and clarity.
+                          </p>
+                          <div
+                            aria-hidden="true"
+                            className="pointer-events-none select-none flex items-center justify-end pr-4 sm:pr-8"
                           >
-                            🏊
-                          </span>
+                            <span
+                              role="presentation"
+                              style={{
+                                animationDuration: '4.7s',
+                                animationDelay: '-2.2s',
+                                filter: 'saturate(1.35) brightness(1.15) drop-shadow(0 0 12px rgba(14, 165, 233, 0.68))',
+                              }}
+                              className="text-3xl sm:text-4xl lg:text-[42px] animate-sport-emoji-3 inline-block leading-none"
+                            >
+                              🏊
+                            </span>
+                          </div>
+                          <p className="p-4 rounded-xl bg-white border border-slate-200 font-medium text-[#1746A2] shadow-sm">
+                            Remember, being mentally strong does not mean never experiencing fear, pressure or self-doubt. It means learning how to respond to these challenges and keep moving forward.
+                          </p>
                         </div>
-                        <p className="p-4 rounded-xl bg-white border border-slate-200 font-medium text-[#1746A2] shadow-sm">
-                          Remember, being mentally strong does not mean never experiencing fear, pressure or self-doubt. It means learning how to respond to these challenges and keep moving forward.
-                        </p>
                       </div>
 
-                      <p className="text-slate-800 font-semibold text-base mb-4">
+                      <p className="prose-copy text-slate-800 font-semibold text-base prose-gap-bottom">
                         Sports psychology can support athletes across different ages, sports, and competitive levels, including:
                       </p>
 
                       {/* Competitive Levels Grid */}
-                      <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5 mb-8">
+                      <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5 prose-block-gap">
                         {[
                           "Young and developing athletes",
                           "School and college athletes",
@@ -1100,13 +1102,13 @@ export default function App() {
                         ))}
                       </div>
 
-                      <p className="text-slate-700 text-base leading-relaxed mb-6">
+                      <p className="prose-copy text-slate-700 text-base prose-gap-bottom">
                         Every athlete is different. Your psychological training should be personalized to your sport, personality, goals, competitive environment, and current challenges.
                       </p>
 
                       <div
                         aria-hidden="true"
-                        className="pointer-events-none select-none flex items-center justify-center mb-6"
+                        className="pointer-events-none select-none flex items-center justify-center prose-gap-bottom"
                       >
                         <span
                           role="presentation"
@@ -1122,16 +1124,16 @@ export default function App() {
                       </div>
 
                       {/* Session Focus Box */}
-                      <div className="p-6 rounded-2xl bg-white border border-slate-200 shadow-sm mb-8">
-                        <h4 className="font-heading font-bold text-lg text-[#1746A2] mb-2">
+                      <div className="p-6 rounded-2xl bg-white border border-slate-200 shadow-sm prose-block-gap">
+                        <h4 className="font-heading font-bold text-lg text-[#1746A2] prose-callout-heading-gap">
                           Sessions may focus on:
                         </h4>
-                        <p className="text-sm sm:text-base font-medium text-slate-700 leading-relaxed">
+                        <p className="prose-copy text-sm sm:text-base font-medium text-slate-700">
                           Confidence • Focus • Motivation • Resilience • Emotional Control • Pressure Management • Goal Setting • Mental Preparation • Performance Routines • Self-Talk • Visualization • Competitive Mindset
                         </p>
                       </div>
 
-                      <div className="space-y-4 text-slate-700 text-base leading-relaxed mb-8">
+                      <div className="prose-flow prose-gap-bottom text-slate-700 text-base">
                         <p>
                           You don't have to wait until something goes wrong to work with a sports psychologist.
                         </p>
@@ -1145,7 +1147,7 @@ export default function App() {
 
                       <div
                         aria-hidden="true"
-                        className="pointer-events-none select-none flex items-center justify-start pl-4 sm:pl-8 mb-6"
+                        className="pointer-events-none select-none flex items-center justify-start pl-4 sm:pl-8 prose-gap-bottom"
                       >
                         <span
                           role="presentation"
@@ -1160,21 +1162,21 @@ export default function App() {
                         </span>
                       </div>
 
-                      <div className="mb-8 space-y-3">
-                        <h4 className="text-2xl font-heading font-bold text-orange-600">
+                      <div className="prose-block-gap">
+                        <h4 className="text-2xl font-heading font-bold text-orange-600 prose-heading-gap">
                           Take the First Step Towards a Stronger You
                         </h4>
-                        <p className="text-slate-700 text-base leading-relaxed">
+                        <p className="prose-copy text-slate-700 text-base">
                           Your sporting journey deserves more than physical preparation. Give your mind the attention it deserves and discover how mental training can support your performance, growth and overall sporting experience.
                         </p>
                       </div>
 
                       {/* Closing Statement Box */}
-                      <div className="p-6 rounded-2xl bg-white border-l-4 border-[#FF735E] shadow-md mb-8">
-                        <p className="font-heading font-bold text-xl text-[#1746A2] mb-2">
+                      <div className="p-6 rounded-2xl bg-white border-l-4 border-[#FF735E] shadow-md prose-block-gap">
+                        <p className="font-heading font-bold text-xl text-[#1746A2] prose-callout-heading-gap">
                           Build the Mind to Race the performance
                         </p>
-                        <p className="text-slate-700 text-base leading-relaxed">
+                        <p className="prose-copy text-slate-700 text-base">
                           Let's work together to develop the mindset that helps you compete with confidence, resilience and purpose.
                         </p>
                       </div>
@@ -1210,7 +1212,7 @@ export default function App() {
                 Athlete Experiences
               </h2>
             </div>
-            <p className="text-slate-600 text-lg italic">
+            <p className="prose-copy text-slate-600 text-lg italic">
               "Real experiences. Stronger minds. Better sporting journeys."
             </p>
           </div>
@@ -1233,7 +1235,7 @@ export default function App() {
                   <h3 className="font-heading font-bold text-xl text-[#1746A2] mb-4">
                     "{testi.shortQuote}"
                   </h3>
-                  <p className="text-slate-700 text-sm leading-relaxed mb-6">
+                  <p className="prose-copy text-slate-700 text-sm mb-6">
                     {testi.snippet}
                   </p>
                 </div>
@@ -1276,7 +1278,7 @@ export default function App() {
                   FORTE MindSport
                 </span>
               </div>
-              <p className="text-sm text-slate-200 mb-6 leading-relaxed">
+              <p className="prose-copy text-sm text-slate-200 mb-6">
                 Building Stronger Minds. Creating Better Performances. Professional sports psychology empowering athletes, coaches, and parents.
               </p>
               <div className="flex items-center gap-3">
@@ -1362,7 +1364,7 @@ export default function App() {
             {/* Col 4: Booking CTA */}
             <div>
               <h4 className="font-heading font-bold text-lg text-white mb-4 tracking-wide">Mental Advantage</h4>
-              <p className="text-sm text-slate-200 mb-4">
+              <p className="prose-copy text-sm text-slate-200 mb-6">
                 Ready to elevate your sporting journey with professional sports psychology?
               </p>
               <button 
@@ -1403,7 +1405,7 @@ export default function App() {
               <h3 className="text-2xl font-heading font-bold text-[#1746A2] mt-1">
                 Book an Appointment
               </h3>
-              <p className="text-sm text-slate-600 mt-1">
+              <p className="prose-copy text-sm text-slate-600 mt-1.5">
                 Take the first step towards building mental resilience and elite performance.
               </p>
             </div>
@@ -1414,7 +1416,7 @@ export default function App() {
                   ✓
                 </div>
                 <h4 className="font-heading font-bold text-xl text-[#1746A2]">Enquiry Ready to Send</h4>
-                <p className="text-sm text-slate-600 max-w-sm mx-auto">
+                <p className="prose-copy text-sm text-slate-600 max-w-sm mx-auto">
                   Thank you, <strong className="text-slate-900">{fullName}</strong>. Your <strong className="text-slate-900">{appointmentMode}</strong> appointment request for <strong className="text-slate-900">{selectedRole}</strong> consultation is ready. Send it directly via WhatsApp or email below:
                 </p>
                 <div className="flex flex-col gap-3 pt-2">
@@ -1535,7 +1537,7 @@ export default function App() {
                   </button>
                 </div>
 
-                <p className="text-center text-[11px] text-slate-500 mt-2">
+                <p className="prose-copy text-center text-[11px] text-slate-500 mt-2">
                   Send your enquiry directly to WhatsApp ({OWNER_WHATSAPP_DISPLAY}) or {OWNER_EMAIL}.
                 </p>
               </form>
@@ -1567,7 +1569,7 @@ export default function App() {
               </h3>
 
               <div className="p-6 rounded-2xl bg-[#F1F5FA] border-l-4 border-[#1746A2] mb-6">
-                <p className="text-slate-800 text-base leading-relaxed italic">
+                <p className="prose-copy text-slate-800 text-base italic">
                   "{t.fullText}"
                 </p>
               </div>
