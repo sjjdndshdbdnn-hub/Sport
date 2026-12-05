@@ -13,6 +13,7 @@ import {
 import { AthleteWatermark } from './components/AthleteWatermark';
 import { SectionSportsEmojis } from './components/SectionSportsEmojis';
 import { FloatingWhatsApp } from './components/FloatingWhatsApp';
+import { FloatingInstagram } from './components/FloatingInstagram';
 
 const OWNER_EMAIL = 'riabelle.joan@gmail.com';
 const OWNER_INSTAGRAM_URL = 'https://www.instagram.com/sports_psychologist_ria?lqvp=MXVlMHpqZzF4azY5OQ==';
@@ -114,8 +115,88 @@ export default function App() {
       snippet: "The athlete describes visualization exercises, breathing techniques, emotional regulation and learning to manage both winning and losing.",
       fullText: "The sessions helped me feel more mentally prepared and confident than ever before. Through targeted visualization exercises, breathwork protocols, and emotional regulation frameworks, I learned how to stay composed through turbulent matches and navigate both victories and defeats with professional clarity and continuous growth.",
       attribution: "An Athlete"
+    },
+    {
+      id: 4,
+      title: "Panjim Boxing & Sports Club",
+      shortQuote: "Her work exemplifies the vital role of sports psychology in competitive sports.",
+      snippet: "Sincere appreciation and heartfelt gratitude to Ms. Riabelle Joan Fernandes, Sports Psychologist, for her exceptional contribution to the mental well-being, psychological preparation, and overall performance of the boxers of Panjim Boxing and Sports Club.",
+      attribution: "Panjim Boxing & Sports Club",
+      subAttribution: "Dr Akash Sadanand Naik Salgaonkar, Secretary",
+      fullLetter: {
+        organization: "Panjim Boxing & Sports Club",
+        regNo: "Reg no: 345/Goa/2011",
+        topDate: "Date: 22/10/2026, Panjim, Goa",
+        heading: "TESTIMONIAL LETTER",
+        salutation: "TO WHOMSOEVER IT MAY CONCERN",
+        paragraphs: [
+          "This is to place on record our sincere appreciation and heartfelt gratitude to Ms. Riabelle Joan Fernandes, Sports Psychologist, for her exceptional contribution to the mental well-being, psychological preparation, and overall performance of the boxers of Panjim Boxing and Sports Club in the lead-up to and during the National Games held in Goa. Ms. Fernandes generously provided professional sports psychology and counselling sessions completely free of cost, without charging a single rupee from any of our boxers.",
+          "During her association with our club, Ms. Fernandes counselled and supported the following nine boxers: A. K. Roshan – Bronze Medal Winner for the National Games, Goa. Pralhad Panda - Quarter Finalist for the National Games, now an All India IBC Champion, and IBC West Zone Champion, a dual title holder. (First ever Goan to do it). Toushib Kabnoor, After Khan, Alina D'Souza, Isha Fernandes, Raul Fernandes, Kailash Gauns and Dhruv.",
+          "Through her guidance, she helped our athletes work towards developing mental strength, self-confidence, emotional balance, concentration, resilience, and a positive competitive outlook. Her support before and during the National Games was particularly significant, as psychological preparedness is an essential component of an athlete's performance, especially in a demanding sport such as boxing. The boxers who received her guidance, along with the management and members of Panjim Boxing and Sports Club, have had an exceptionally positive experience working with her.",
+          "On behalf of Panjim Boxing and Sports Club, we extend our deepest gratitude and appreciation to Ms. Riabelle Joan Fernandes for her outstanding service, generosity, and commitment to the development of our boxers. Her work exemplifies the vital role of sports psychology in competitive sports and sets an admirable example of how professional expertise can be used to support athletes and strengthen the sporting community."
+        ],
+        signOff: [
+          "Yours sincerely,",
+          "Dr Akash Sadanand Naik Salgaonkar,",
+          "Secretary,",
+          "Panjim Boxing and Sports Club",
+          "Date: 22/10/2026"
+        ],
+        contact: [
+          "Phone: (+91) 940 475 9727",
+          "Email: panjimboxingclub@gmail.com",
+          "Address: Bhuttem Bhat, Merces, Tiswadi, Goa"
+        ]
+      }
+    },
+    {
+      id: 5,
+      title: "GOA TABLE TENNIS TRAINING CENTRE",
+      shortQuote: "The sessions were thoughtfully structured, engaging, and relevant to the needs of young athletes.",
+      snippet: "The psychological sessions conducted by Mrs. Riabelle Joan at our academy were highly informative, insightful, and beneficial for our students.",
+      attribution: "GOA TABLE TENNIS TRAINING CENTRE",
+      subAttribution: "Date: 27th October 2026",
+      fullLetter: {
+        organization: "GOA TABLE TENNIS TRAINING CENTRE",
+        heading: "TESTIMONIAL",
+        subHeading: "Psychological Wellness and Sports Performance Sessions",
+        paragraphs: [
+          "The psychological sessions conducted by Mrs. Riabelle Joan at our academy were highly informative, insightful, and beneficial for our students. They provided valuable guidance on mental well-being, emotional regulation, confidence-building, stress management, and handling the pressure associated with competitive sports.",
+          "The sessions were thoughtfully structured, engaging, and relevant to the needs of young athletes. They helped students better understand the psychological aspects of sports performance and the importance of maintaining a positive, focused, and resilient mindset. The insights and techniques shared will support our players in strengthening concentration, overcoming challenges, managing competitive pressure, and performing to the best of their abilities, both on and off the field.",
+          "We sincerely appreciate Mrs. Riabelle Joan's time, dedication, and commitment to supporting the mental and emotional development of our students. Such initiatives play a vital role in the holistic development of young athletes, fostering both sporting excellence and personal growth. We look forward to more meaningful and enriching sessions in the future."
+        ],
+        signOff: [
+          "With sincere appreciation,",
+          "GOA TABLE TENNIS TRAINING CENTRE",
+          "Date: 27th October 2026"
+        ],
+        contact: [
+          "Contact: 9822176086 (Lenie Do Rosario)",
+          "Address: 2nd floor, Calazancio Fernandez Hall, near St. Joaquin Chapel, Borda Margao, Goa, 403601",
+          "Email: goatabletennistrainingcentre@gmail.com"
+        ]
+      }
     }
-  ];
+  ] as Array<{
+    id: number;
+    title: string;
+    shortQuote: string;
+    snippet: string;
+    fullText?: string;
+    attribution: string;
+    subAttribution?: string;
+    fullLetter?: {
+      organization: string;
+      regNo?: string;
+      topDate?: string;
+      heading: string;
+      subHeading?: string;
+      salutation?: string;
+      paragraphs: string[];
+      signOff: string[];
+      contact: string[];
+    };
+  }>;
 
   return (
     <div className="min-h-screen bg-white text-slate-900 selection:bg-[#1746A2] selection:text-white font-sans antialiased">
@@ -219,117 +300,111 @@ export default function App() {
       </header>
 
       {/* Hero Section */}
-      <section className="relative overflow-hidden bg-gradient-to-b from-[#F1F5FA] to-white pt-2 sm:pt-2.5 pb-20 lg:pt-3 lg:pb-32">
+      <section className="relative overflow-hidden bg-gradient-to-b from-[#F1F5FA] to-white pt-4 sm:pt-6 pb-20 lg:pb-28">
         {/* Subtle background watermarks */}
         <div className="absolute top-10 left-10 w-96 h-96 rounded-full bg-[#1746A2]/5 blur-3xl pointer-events-none" />
         <div className="absolute bottom-10 right-10 w-96 h-96 rounded-full bg-[#FF735E]/5 blur-3xl pointer-events-none" />
 
         <div className="max-w-7xl mx-auto px-6 relative z-10">
-          <div className="inline-flex items-center gap-2.5 px-4 sm:px-5 py-2 sm:py-2.5 rounded-full bg-[#1746A2]/10 text-[#1746A2] text-xs sm:text-sm md:text-base font-semibold tracking-wide uppercase mb-8 lg:mb-10">
+          <div className="inline-flex items-center gap-2.5 px-4 sm:px-5 py-2 sm:py-2.5 rounded-full bg-[#1746A2]/10 text-[#1746A2] text-xs sm:text-sm md:text-base font-semibold tracking-wide uppercase mb-5 sm:mb-6">
             <Sparkles className="w-4 h-4 sm:w-5 sm:h-5 text-[#FF735E] shrink-0" />
             <span>Elite Sports Psychology Practice | Mental Performance Specialist</span>
           </div>
 
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
+          {/* Top Hero Motivational Banner Image */}
+          <div className="relative rounded-2xl overflow-hidden shadow-2xl border border-slate-200/85 bg-[#1746A2]/10 group mb-10 sm:mb-12">
+            <img 
+              src="/assets/aistudio/1796203534245_e2459484.png" 
+              alt="Athlete running up steps of discipline, hard work, focus, confidence, consistency, determination, and success" 
+              className="w-full aspect-[16/9] max-h-[640px] object-cover object-center group-hover:scale-[1.02] transition-transform duration-700"
+              referrerPolicy="no-referrer"
+            />
+            <div className="absolute inset-0 bg-gradient-to-t from-[#1746A2]/40 via-transparent to-transparent pointer-events-none" />
             
-            {/* Left Content Column */}
-            <div className="lg:col-span-6 flex flex-col items-start text-left">
-
-              <h1 className="text-4xl sm:text-5xl lg:text-6xl font-heading font-bold italic tracking-tight leading-[1.15] mb-6 animate-hero-float text-balance">
-                <span className="inline-flex flex-wrap gap-x-[0.26em] gap-y-1 animate-tagline-reveal-1">
-                  <span className="inline-block pr-[0.08em] bg-clip-text text-transparent bg-[linear-gradient(110deg,#1746A2_20%,#4778D4_42%,#8FB8FF_50%,#4778D4_58%,#1746A2_80%)] animate-hero-shine">
-                    BUILD
-                  </span>
-                  <span className="inline-block pr-[0.08em] bg-clip-text text-transparent bg-[linear-gradient(110deg,#1746A2_20%,#4778D4_42%,#8FB8FF_50%,#4778D4_58%,#1746A2_80%)] animate-hero-shine">
-                    YOUR
-                  </span>
-                  <span className="inline-block pr-[0.1em] bg-clip-text text-transparent bg-[linear-gradient(110deg,#FF5238_20%,#FF735E_42%,#FFD2CA_50%,#FF735E_58%,#FF5238_80%)] animate-hero-shine">
-                    MIND
-                  </span>
-                </span>
-                <br />
-                <span className="inline-flex flex-wrap gap-x-[0.26em] gap-y-1 animate-tagline-reveal-2">
-                  <span className="inline-block pr-[0.08em] bg-clip-text text-transparent bg-[linear-gradient(110deg,#1746A2_20%,#4778D4_42%,#8FB8FF_50%,#4778D4_58%,#1746A2_80%)] animate-hero-shine">
-                    TO
-                  </span>
-                  <span className="inline-block pr-[0.08em] bg-clip-text text-transparent bg-[linear-gradient(110deg,#1746A2_20%,#4778D4_42%,#8FB8FF_50%,#4778D4_58%,#1746A2_80%)] animate-hero-shine">
-                    RACE
-                  </span>
-                  <span className="inline-block pr-[0.08em] bg-clip-text text-transparent bg-[linear-gradient(110deg,#1746A2_20%,#4778D4_42%,#8FB8FF_50%,#4778D4_58%,#1746A2_80%)] animate-hero-shine">
-                    YOUR
-                  </span>
-                  <span className="inline-block pr-[0.1em] bg-clip-text text-transparent bg-[linear-gradient(110deg,#FF5238_20%,#FF735E_42%,#FFD2CA_50%,#FF735E_58%,#FF5238_80%)] animate-hero-shine">
-                    PERFORMANCE
-                  </span>
-                </span>
-              </h1>
-
-              <p className="prose-copy text-lg text-slate-600 max-w-xl prose-block-gap font-normal">
-                Physical training prepares the body, but mental training prepares the athlete to make the most of every opportunity. Discover peak composure, unwavering confidence, and elite resilience under pressure.
-              </p>
-
-              <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 w-full sm:w-auto">
-                <button 
-                  onClick={() => openBookingModal('Athlete')}
-                  className="px-7 py-4 rounded-xl bg-[#FF735E] hover:bg-[#ff5d44] text-white font-semibold text-base shadow-xl shadow-[#FF735E]/30 transition-all transform hover:-translate-y-0.5 flex items-center justify-center gap-2 group"
-                >
-                  Book Athlete Consultation
-                  <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
-                </button>
-                <a 
-                  href="#founder"
-                  className="px-7 py-4 rounded-xl bg-white hover:bg-slate-50 text-[#1746A2] font-semibold text-base border border-slate-200 shadow-sm transition-all text-center flex items-center justify-center gap-2"
-                >
-                  Meet the Founder
-                </a>
+            {/* Floating Badge */}
+            <div className="absolute bottom-3 sm:bottom-6 left-3 sm:left-6 right-3 sm:right-6 p-3 sm:p-4 rounded-xl bg-white/90 backdrop-blur-md border border-white/20 shadow-lg flex items-center justify-between">
+              <div className="flex items-center gap-3">
+                <div className="w-9 h-9 sm:w-10 sm:h-10 rounded-lg bg-[#FF735E]/15 flex items-center justify-center text-[#FF735E] shrink-0">
+                  <Zap className="w-4 h-4 sm:w-5 sm:h-5" />
+                </div>
+                <div>
+                  <div className="text-xs sm:text-sm font-bold text-slate-900">Mental Strength & Growth</div>
+                  <div className="text-[11px] sm:text-xs text-slate-600">Composure under pressure & focus</div>
+                </div>
               </div>
-
-              {/* Trust Indicators */}
-              <div className="mt-12 pt-8 border-t border-slate-200/80 grid grid-cols-3 gap-6 w-full">
-                <div>
-                  <div className="text-2xl font-heading font-bold text-[#1746A2]">1-on-1</div>
-                  <div className="text-xs text-slate-500 font-medium">Specialized Sessions</div>
-                </div>
-                <div>
-                  <div className="text-2xl font-heading font-bold text-[#1746A2]">Multi-Sport</div>
-                  <div className="text-xs text-slate-500 font-medium">Boxing, Volleyball & More</div>
-                </div>
-                <div>
-                  <div className="text-2xl font-heading font-bold text-[#1746A2]">Holistic</div>
-                  <div className="text-xs text-slate-500 font-medium">Athletes, Coaches & Parents</div>
-                </div>
+              <div className="hidden sm:block text-xs font-bold text-[#1746A2] px-3 py-1.5 rounded-lg bg-[#1746A2]/10">
+                FORTE Method
               </div>
             </div>
+          </div>
 
-            {/* Right Visual Column (Runner with rising performance bars) */}
-            <div className="lg:col-span-6 relative">
-              <div className="relative rounded-2xl overflow-hidden shadow-2xl border border-slate-200/85 bg-[#1746A2]/10 group">
-                <img 
-                  src="/assets/aistudio/1796203534245_e2459484.png" 
-                  alt="Athlete running up steps of discipline, hard work, focus, confidence, consistency, determination, and success" 
-                  className="w-full h-[420px] sm:h-[480px] object-cover object-center group-hover:scale-105 transition-transform duration-700"
-                  referrerPolicy="no-referrer"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-[#1746A2]/40 via-transparent to-transparent pointer-events-none" />
-                
-                {/* Floating Badge */}
-                <div className="absolute bottom-6 left-6 right-6 p-4 rounded-xl bg-white/90 backdrop-blur-md border border-white/20 shadow-lg flex items-center justify-between">
-                  <div className="flex items-center gap-3">
-                    <div className="w-10 h-10 rounded-lg bg-[#FF735E]/15 flex items-center justify-center text-[#FF735E]">
-                      <Zap className="w-5 h-5" />
-                    </div>
-                    <div>
-                      <div className="text-sm font-bold text-slate-900">Mental Strength & Growth</div>
-                      <div className="text-xs text-slate-600">Composure under pressure & focus</div>
-                    </div>
-                  </div>
-                  <div className="hidden sm:block text-xs font-bold text-[#1746A2] px-3 py-1.5 rounded-lg bg-[#1746A2]/10">
-                    FORTE Method
-                  </div>
-                </div>
-              </div>
+          {/* Hero Content Below Banner */}
+          <div className="max-w-3xl flex flex-col items-start text-left">
+
+            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-heading font-bold italic tracking-tight leading-[1.15] mb-6 animate-hero-float text-balance">
+              <span className="inline-flex flex-wrap gap-x-[0.26em] gap-y-1 animate-tagline-reveal-1">
+                <span className="inline-block pr-[0.08em] bg-clip-text text-transparent bg-[linear-gradient(110deg,#1746A2_20%,#4778D4_42%,#8FB8FF_50%,#4778D4_58%,#1746A2_80%)] animate-hero-shine">
+                  BUILD
+                </span>
+                <span className="inline-block pr-[0.08em] bg-clip-text text-transparent bg-[linear-gradient(110deg,#1746A2_20%,#4778D4_42%,#8FB8FF_50%,#4778D4_58%,#1746A2_80%)] animate-hero-shine">
+                  YOUR
+                </span>
+                <span className="inline-block pr-[0.1em] bg-clip-text text-transparent bg-[linear-gradient(110deg,#FF5238_20%,#FF735E_42%,#FFD2CA_50%,#FF735E_58%,#FF5238_80%)] animate-hero-shine">
+                  MIND
+                </span>
+              </span>
+              <br />
+              <span className="inline-flex flex-wrap gap-x-[0.26em] gap-y-1 animate-tagline-reveal-2">
+                <span className="inline-block pr-[0.08em] bg-clip-text text-transparent bg-[linear-gradient(110deg,#1746A2_20%,#4778D4_42%,#8FB8FF_50%,#4778D4_58%,#1746A2_80%)] animate-hero-shine">
+                  TO
+                </span>
+                <span className="inline-block pr-[0.08em] bg-clip-text text-transparent bg-[linear-gradient(110deg,#1746A2_20%,#4778D4_42%,#8FB8FF_50%,#4778D4_58%,#1746A2_80%)] animate-hero-shine">
+                  RACE
+                </span>
+                <span className="inline-block pr-[0.08em] bg-clip-text text-transparent bg-[linear-gradient(110deg,#1746A2_20%,#4778D4_42%,#8FB8FF_50%,#4778D4_58%,#1746A2_80%)] animate-hero-shine">
+                  YOUR
+                </span>
+                <span className="inline-block pr-[0.1em] bg-clip-text text-transparent bg-[linear-gradient(110deg,#FF5238_20%,#FF735E_42%,#FFD2CA_50%,#FF735E_58%,#FF5238_80%)] animate-hero-shine">
+                  PERFORMANCE
+                </span>
+              </span>
+            </h1>
+
+            <p className="prose-copy text-lg text-slate-600 max-w-xl prose-block-gap font-normal">
+              Physical training prepares the body, but mental training prepares the athlete to make the most of every opportunity. Discover peak composure, unwavering confidence, and elite resilience under pressure.
+            </p>
+
+            <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 w-full sm:w-auto">
+              <button 
+                onClick={() => openBookingModal('Athlete')}
+                className="px-7 py-4 rounded-xl bg-[#FF735E] hover:bg-[#ff5d44] text-white font-semibold text-base shadow-xl shadow-[#FF735E]/30 transition-all transform hover:-translate-y-0.5 flex items-center justify-center gap-2 group"
+              >
+                Book Athlete Consultation
+                <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
+              </button>
+              <a 
+                href="#founder"
+                className="px-7 py-4 rounded-xl bg-white hover:bg-slate-50 text-[#1746A2] font-semibold text-base border border-slate-200 shadow-sm transition-all text-center flex items-center justify-center gap-2"
+              >
+                Meet the Founder
+              </a>
             </div>
 
+            {/* Trust Indicators */}
+            <div className="mt-12 pt-8 border-t border-slate-200/80 grid grid-cols-3 gap-6 w-full">
+              <div>
+                <div className="text-2xl font-heading font-bold text-[#1746A2]">1-on-1</div>
+                <div className="text-xs text-slate-500 font-medium">Specialized Sessions</div>
+              </div>
+              <div>
+                <div className="text-2xl font-heading font-bold text-[#1746A2]">Multi-Sport</div>
+                <div className="text-xs text-slate-500 font-medium">Boxing, Volleyball & More</div>
+              </div>
+              <div>
+                <div className="text-2xl font-heading font-bold text-[#1746A2]">Holistic</div>
+                <div className="text-xs text-slate-500 font-medium">Athletes, Coaches & Parents</div>
+              </div>
+            </div>
           </div>
         </div>
       </section>
@@ -353,6 +428,9 @@ export default function App() {
                 <h2 className="text-3xl sm:text-4xl font-heading font-bold text-white">
                   About the Founder
                 </h2>
+                <div className="text-base sm:text-lg font-semibold text-white/95 mt-1">
+                  Riabelle Joan Fernandes
+                </div>
               </div>
 
               <div className="prose-flow prose-block-gap text-slate-700 text-base sm:text-lg">
@@ -398,15 +476,16 @@ export default function App() {
               <div className="sticky top-28">
                 <div className="relative rounded-2xl overflow-hidden shadow-2xl border border-slate-200">
                   <img 
-                    src="/assets/aistudio/1796204701425_38070a93.png" 
-                    alt="Founder and Sports Psychologist in professional office" 
+                    src="/assets/aistudio/IMG-20261205-WA0004_c27c8ba7.jpg" 
+                    alt="Riabelle Joan Fernandes, Founder and Sports Psychologist in professional office" 
                     className="w-full h-[520px] object-cover object-top"
                     referrerPolicy="no-referrer"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-[#1746A2]/60 via-transparent to-transparent pointer-events-none" />
                   <div className="absolute bottom-6 left-6 right-6 text-white">
                     <div className="text-xs font-semibold uppercase tracking-widest text-[#FF735E] mb-1">Expert Leadership</div>
-                    <div className="text-xl font-heading font-bold">Sports Psychologist & Founder</div>
+                    <div className="text-2xl font-heading font-bold">Riabelle Joan Fernandes</div>
+                    <div className="text-sm font-semibold text-white/95 mt-0.5">Sports Psychologist & Founder</div>
                     <div className="text-xs text-white/80 mt-1">Empowering elite athletes across Goa & beyond</div>
                   </div>
                 </div>
@@ -435,7 +514,7 @@ export default function App() {
             <div className="flex items-center gap-4">
               <span className="w-1.5 h-8 sm:h-9 rounded-full bg-[#FF735E] shrink-0" aria-hidden="true" />
               <span className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold tracking-wide">
-                PARENTS
+                FOR PARENTS
               </span>
             </div>
             <span
@@ -666,7 +745,7 @@ export default function App() {
             <div className="flex items-center gap-4">
               <span className="w-1.5 h-8 sm:h-9 rounded-full bg-[#FF735E] shrink-0" aria-hidden="true" />
               <span className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold tracking-wide">
-                COACHES
+                FOR COACHES
               </span>
             </div>
             <span
@@ -926,7 +1005,7 @@ export default function App() {
             <div className="flex items-center gap-4">
               <span className="w-1.5 h-8 sm:h-9 rounded-full bg-[#FF735E] shrink-0" aria-hidden="true" />
               <span className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold tracking-wide">
-                ATHLETES
+                FOR ATHLETES
               </span>
             </div>
             <span
@@ -1123,15 +1202,6 @@ export default function App() {
                         </span>
                       </div>
 
-                      {/* Session Focus Box */}
-                      <div className="p-6 rounded-2xl bg-white border border-slate-200 shadow-sm prose-block-gap">
-                        <h4 className="font-heading font-bold text-lg text-[#1746A2] prose-callout-heading-gap">
-                          Sessions may focus on:
-                        </h4>
-                        <p className="prose-copy text-sm sm:text-base font-medium text-slate-700">
-                          Confidence • Focus • Motivation • Resilience • Emotional Control • Pressure Management • Goal Setting • Mental Preparation • Performance Routines • Self-Talk • Visualization • Competitive Mindset
-                        </p>
-                      </div>
 
                       <div className="prose-flow prose-gap-bottom text-slate-700 text-base">
                         <p>
@@ -1217,7 +1287,7 @@ export default function App() {
             </p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             {testimonialsData.map((testi, idx) => (
               <div 
                 key={testi.id} 
@@ -1240,7 +1310,7 @@ export default function App() {
                   </p>
                 </div>
 
-                <div className="pt-6 border-t border-slate-200/80 flex items-center justify-between">
+                <div className="pt-6 border-t border-slate-200/80 flex items-center justify-between gap-3">
                   <div>
                     <div className="font-heading font-bold text-slate-900">{testi.attribution}</div>
                     {testi.subAttribution && (
@@ -1249,7 +1319,7 @@ export default function App() {
                   </div>
                   <button 
                     onClick={() => setActiveTestimonial(testi.id)}
-                    className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#1746A2] hover:text-[#FF735E] transition-colors bg-white px-3 py-2 rounded-lg shadow-sm border border-slate-200"
+                    className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#1746A2] hover:text-[#FF735E] transition-colors bg-white px-3 py-2 rounded-lg shadow-sm border border-slate-200 shrink-0"
                   >
                     Read Full Letter
                     <ExternalLink className="w-3 h-3" />
@@ -1552,7 +1622,7 @@ export default function App() {
         if (!t) return null;
         return (
           <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/60 backdrop-blur-sm animate-in fade-in duration-200">
-            <div className="bg-white rounded-3xl max-w-lg w-full p-8 shadow-2xl border border-slate-200 relative animate-in zoom-in-95 duration-200">
+            <div className={`bg-white rounded-3xl w-full p-8 shadow-2xl border border-slate-200 relative animate-in zoom-in-95 duration-200 max-h-[90vh] overflow-y-auto ${t.fullLetter ? 'max-w-2xl' : 'max-w-lg'}`}>
               <button 
                 onClick={() => setActiveTestimonial(null)}
                 className="absolute top-6 right-6 p-2 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-700 transition-colors"
@@ -1568,11 +1638,56 @@ export default function App() {
                 {t.title}
               </h3>
 
-              <div className="p-6 rounded-2xl bg-[#F1F5FA] border-l-4 border-[#1746A2] mb-6">
-                <p className="prose-copy text-slate-800 text-base italic">
-                  "{t.fullText}"
-                </p>
-              </div>
+              {t.fullLetter ? (
+                <div className="p-6 rounded-2xl bg-[#F1F5FA] border-l-4 border-[#1746A2] mb-6 space-y-4">
+                  <div className="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-2 pb-4 border-b border-slate-200">
+                    <div>
+                      <div className="font-heading font-bold text-lg text-[#1746A2]">{t.fullLetter.organization}</div>
+                      {t.fullLetter.regNo && (
+                        <div className="text-xs font-medium text-slate-600">{t.fullLetter.regNo}</div>
+                      )}
+                    </div>
+                    {t.fullLetter.topDate && (
+                      <div className="text-xs font-semibold text-slate-700 sm:text-right">{t.fullLetter.topDate}</div>
+                    )}
+                  </div>
+
+                  <div>
+                    <div className="font-heading font-bold text-base text-[#1746A2]">{t.fullLetter.heading}</div>
+                    {t.fullLetter.subHeading && (
+                      <div className="text-sm font-semibold text-slate-800 mt-0.5">{t.fullLetter.subHeading}</div>
+                    )}
+                    {t.fullLetter.salutation && (
+                      <div className="text-xs font-bold text-slate-800 uppercase tracking-wide mt-0.5">{t.fullLetter.salutation}</div>
+                    )}
+                  </div>
+
+                  <div className="prose-flow text-slate-800 text-sm sm:text-base">
+                    {t.fullLetter.paragraphs.map((para, pIdx) => (
+                      <p key={pIdx}>{para}</p>
+                    ))}
+                  </div>
+
+                  <div className="pt-4 border-t border-slate-200 grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs sm:text-sm text-slate-700">
+                    <div>
+                      {t.fullLetter.signOff.map((line, sIdx) => (
+                        <p key={sIdx} className={`prose-copy ${sIdx === 1 ? 'font-bold text-slate-900' : ''}`}>{line}</p>
+                      ))}
+                    </div>
+                    <div className="sm:text-right">
+                      {t.fullLetter.contact.map((line, cIdx) => (
+                        <p key={cIdx} className="prose-copy">{line}</p>
+                      ))}
+                    </div>
+                  </div>
+                </div>
+              ) : (
+                <div className="p-6 rounded-2xl bg-[#F1F5FA] border-l-4 border-[#1746A2] mb-6">
+                  <p className="prose-copy text-slate-800 text-base italic">
+                    "{t.fullText}"
+                  </p>
+                </div>
+              )}
 
               <div className="flex items-center justify-between pt-4 border-t border-slate-200">
                 <div>
@@ -1593,6 +1708,7 @@ export default function App() {
         );
       })()}
 
+      <FloatingInstagram url={OWNER_INSTAGRAM_URL} handle={OWNER_INSTAGRAM_HANDLE} />
       <FloatingWhatsApp onOpenBooking={() => openBookingModal('Athlete')} />
 
     </div>
