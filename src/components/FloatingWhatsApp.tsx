@@ -53,7 +53,7 @@ export function FloatingWhatsApp({ onOpenBooking }: FloatingWhatsAppProps) {
 
             {/* Body */}
             <div className="p-4 bg-[#F1F5FA] space-y-3">
-              <div className="bg-white rounded-xl rounded-tl-sm p-3.5 shadow-sm border border-slate-200/80 text-sm text-slate-700">
+              <div className="bg-white rounded-xl rounded-tl-sm p-3.5 shadow-sm border border-slate-200/80 text-slate-700">
                 <p className="prose-copy">
                   Hello! Interested in sports psychology sessions for Athletes, Parents, or Coaches? Write a quick note below to chat directly on WhatsApp or open the consultation form.
                 </p>
