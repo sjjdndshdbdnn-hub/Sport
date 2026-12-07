@@ -314,9 +314,9 @@ export default function App() {
           {/* Top Hero Motivational Banner Image */}
           <div className="relative rounded-2xl overflow-hidden shadow-2xl border border-slate-200/85 bg-[#1746A2]/10 group mb-10 sm:mb-12">
             <img 
-              src="/assets/aistudio/1796203534245_e2459484.png" 
-              alt="Athlete running up steps of discipline, hard work, focus, confidence, consistency, determination, and success" 
-              className="w-full aspect-[16/9] max-h-[640px] object-cover object-center group-hover:scale-[1.02] transition-transform duration-700"
+              src="/assets/aistudio/IMG-20261207-WA0000_f841f58e.jpg" 
+              alt="Athletes running together outdoors during endurance training" 
+              className="w-full aspect-[16/9] max-h-[640px] object-cover object-[center_65%] group-hover:scale-[1.02] transition-transform duration-700"
               referrerPolicy="no-referrer"
             />
             <div className="absolute inset-0 bg-gradient-to-t from-[#1746A2]/40 via-transparent to-transparent pointer-events-none" />
@@ -421,7 +421,7 @@ export default function App() {
             
             {/* Left Content */}
             <div className="lg:col-span-7 flex flex-col">
-              <div className="w-full rounded-xl bg-red-600 px-6 py-4 mb-6 shadow-md shadow-red-600/20">
+              <div className="w-full rounded-xl bg-red-600 px-6 py-4 mb-6 shadow-md shadow-red-600/20 outline outline-1 outline-[#1746A2] outline-offset-[1px]">
                 <div className="text-xs font-semibold tracking-wider text-white/90 uppercase mb-1">
                   Founder | Sports Psychologist
                 </div>
@@ -450,7 +450,7 @@ export default function App() {
                   As the Founder of my practice, I aspire to build a space that encourages mental well-being alongside sporting excellence, where seeking psychological support is viewed as a strength and mental training becomes an integral part of athletic development.
                 </p>
                 <p className="text-slate-600 text-sm sm:text-base">
-                  I have conducted individual one-on-one sports psychology sessions with athletes across various disciplines, including boxing, beach volleyball, table tennis and athletics, helping them develop essential mental skills such as confidence, focus, motivation, resilience and emotional regulation.
+                  I conducted individual one-on-one sports psychology sessions with athletes across various disciplines, including boxing, beach volleyball, table tennis and athletics, helping them develop essential mental skills such as confidence, focus, motivation, resilience and emotional regulation.
                 </p>
                 <p className="text-slate-600 text-sm sm:text-base">
                   Beyond individual athlete development, I have also conducted group sessions for parents and coaches across Goa, emphasising the importance of mental well-being, positive sporting environments and the role of support systems in an athlete's development.
@@ -496,497 +496,7 @@ export default function App() {
         </div>
       </section>
 
-      {/* SECTION TWO — For Parents */}
-      <section id="parents" className={`bg-[#F1F5FA] relative overflow-hidden scroll-mt-20 transition-all duration-300 ${openSections.parents ? 'py-12 sm:py-16' : 'py-12 sm:py-16'}`}>
-        {!openSections.parents && <SectionSportsEmojis section="parents" />}
-        <div className="max-w-7xl mx-auto px-6 relative z-10">
-          <button
-            type="button"
-            onClick={() => toggleSection('parents')}
-            aria-expanded={openSections.parents}
-            aria-controls="parents-accordion-panel"
-            className={`w-full flex items-center justify-between gap-4 px-6 sm:px-8 py-5 sm:py-6 rounded-2xl border transition-all duration-300 text-left cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FF735E] focus-visible:ring-offset-2 ${
-              openSections.parents
-                ? 'bg-[#1746A2] border-[#1746A2] text-white shadow-lg shadow-[#1746A2]/15'
-                : 'bg-white border-slate-200/90 text-[#1746A2] shadow-sm hover:border-[#4778D4] hover:shadow-md'
-            }`}
-          >
-            <div className="flex items-center gap-4">
-              <span className="w-1.5 h-8 sm:h-9 rounded-full bg-[#FF735E] shrink-0" aria-hidden="true" />
-              <span className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold tracking-wide">
-                FOR PARENTS
-              </span>
-            </div>
-            <span
-              aria-hidden="true"
-              className={`w-10 h-10 sm:w-11 sm:h-11 rounded-xl flex items-center justify-center shrink-0 transition-colors duration-300 ${
-                openSections.parents
-                  ? 'bg-[#FF735E] text-white'
-                  : 'bg-[#1746A2]/10 text-[#1746A2]'
-              }`}
-            >
-              <span className="relative w-4 h-4 block">
-                <span className="absolute inset-x-0 top-1/2 -translate-y-1/2 h-0.5 rounded-full bg-current" />
-                <span
-                  className={`absolute inset-y-0 left-1/2 -translate-x-1/2 w-0.5 rounded-full bg-current transition-all duration-300 ease-out ${
-                    openSections.parents ? 'rotate-90 opacity-0 scale-y-0' : 'rotate-0 opacity-100 scale-y-100'
-                  }`}
-                />
-              </span>
-            </span>
-          </button>
-
-          <AnimatePresence initial={false}>
-            {openSections.parents && (
-              <motion.div
-                id="parents-accordion-panel"
-                key="parents-content"
-                initial={{ height: 0, opacity: 0 }}
-                animate={{ height: 'auto', opacity: 1 }}
-                exit={{ height: 0, opacity: 0 }}
-                transition={{ duration: 0.45, ease: [0.22, 1, 0.36, 1] }}
-                className="overflow-hidden"
-              >
-                <div className="pt-6 sm:pt-8 pb-4">
-                  <div
-                    aria-hidden="true"
-                    className="pointer-events-none select-none flex items-center justify-between px-4 sm:px-10 pb-6 sm:pb-8"
-                  >
-                    <span
-                      role="presentation"
-                      style={{
-                        animationDuration: '3.8s',
-                        animationDelay: '0s',
-                        filter: 'saturate(1.35) brightness(1.15) drop-shadow(0 0 12px rgba(255, 115, 94, 0.65))',
-                      }}
-                      className="text-3xl sm:text-4xl lg:text-[42px] animate-sport-emoji-1 inline-block leading-none"
-                    >
-                      🏏
-                    </span>
-                    <span
-                      role="presentation"
-                      style={{
-                        animationDuration: '4.3s',
-                        animationDelay: '-1.2s',
-                        filter: 'saturate(1.35) brightness(1.15) drop-shadow(0 0 14px rgba(250, 204, 21, 0.7))',
-                      }}
-                      className="text-3xl sm:text-4xl lg:text-[42px] animate-sport-emoji-2 inline-block leading-none"
-                    >
-                      🏆
-                    </span>
-                    <span
-                      role="presentation"
-                      style={{
-                        animationDuration: '4.6s',
-                        animationDelay: '-2.4s',
-                        filter: 'saturate(1.3) brightness(1.15) drop-shadow(0 0 12px rgba(71, 120, 212, 0.65))',
-                      }}
-                      className="text-3xl sm:text-4xl lg:text-[42px] animate-sport-emoji-3 inline-block leading-none"
-                    >
-                      ⚽
-                    </span>
-                  </div>
-
-                  <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
-                    
-                    {/* Left Photo Column */}
-                    <div className="lg:col-span-5 order-2 lg:order-1">
-                      <div
-                        aria-hidden="true"
-                        className="pointer-events-none select-none flex items-center justify-start pl-4 sm:pl-6 mb-5"
-                      >
-                        <span
-                          role="presentation"
-                          style={{
-                            animationDuration: '4.1s',
-                            animationDelay: '-0.8s',
-                            filter: 'saturate(1.35) brightness(1.14) drop-shadow(0 0 12px rgba(249, 115, 22, 0.68))',
-                          }}
-                          className="text-3xl sm:text-4xl lg:text-[42px] animate-sport-emoji-4 inline-block leading-none"
-                        >
-                          🏀
-                        </span>
-                      </div>
-                      <div className="relative rounded-2xl overflow-hidden shadow-2xl border border-slate-200">
-                        <img 
-                          src="/assets/aistudio/1796204515532_e3f095b4.png" 
-                          alt="Sports psychologist discussing with parents" 
-                          className="w-full h-[480px] object-cover object-center"
-                          referrerPolicy="no-referrer"
-                        />
-                        <div className="absolute inset-0 bg-gradient-to-t from-[#1746A2]/50 via-transparent to-transparent pointer-events-none" />
-                        <div className="absolute bottom-6 left-6 right-6 text-white">
-                          <div className="text-xs font-semibold uppercase tracking-widest text-[#FF735E] mb-1">Family Support System</div>
-                          <div className="text-xl font-heading font-bold">Working Alongside Parents</div>
-                        </div>
-                      </div>
-                      <div
-                        aria-hidden="true"
-                        className="pointer-events-none select-none flex items-center justify-end pr-4 sm:pr-6 mt-5"
-                      >
-                        <span
-                          role="presentation"
-                          style={{
-                            animationDuration: '4.9s',
-                            animationDelay: '-1.9s',
-                            filter: 'saturate(1.35) brightness(1.15) drop-shadow(0 0 12px rgba(132, 204, 22, 0.68))',
-                          }}
-                          className="text-3xl sm:text-4xl lg:text-[42px] animate-sport-emoji-5 inline-block leading-none"
-                        >
-                          🎾
-                        </span>
-                      </div>
-                    </div>
-
-                    {/* Right Content Column */}
-                    <div className="lg:col-span-7 order-1 lg:order-2 flex flex-col">
-                      <div className="w-full rounded-xl bg-red-600 px-6 py-4 mb-6 shadow-md shadow-red-600/20">
-                        <div className="text-xs font-semibold tracking-wider text-white/90 uppercase mb-1">
-                          Parent Partnership
-                        </div>
-                        <h2 className="text-3xl sm:text-4xl font-heading font-bold text-white">
-                          Parents
-                        </h2>
-                      </div>
-
-                      <div className="prose-flow prose-block-gap text-slate-700 text-base">
-                        <p>
-                          "Every athlete has a parent who dreams, encourages, sacrifices and hopes to see their child succeed. But have you ever wondered what goes on in your child's mind while they pursue their sporting dreams?
-                        </p>
-                        <p>
-                          As parents, you are your child's first support system. Your encouragement, understanding and approach towards sport can have a lasting influence on how your child experiences their sporting journey.
-                        </p>
-                        <p className="text-slate-600">
-                          However, young athletes often face challenges that may not always be visible — performance anxiety, fear of failure, self-doubt, pressure to win, disappointment after a loss and the constant expectation to perform.
-                        </p>
-                        <p>
-                          This is where a Sports Psychologist plays an important role."
-                        </p>
-                      </div>
-
-                      <h3 className="prose-copy font-sans font-normal tracking-normal text-slate-600 text-base prose-heading-gap">
-                        Why Does Your Child Need a Sports Psychologist?
-                      </h3>
-                      <p className="prose-copy text-slate-600 text-sm prose-block-gap">
-                        A sports psychologist helps young athletes develop the mental skills required to perform at their best while maintaining a healthy relationship with sport.
-                      </p>
-
-                      {/* Icon-based bullet points grid */}
-                      <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 prose-block-gap">
-                        {[
-                          "Build Confidence",
-                          "Manage Performance Pressure",
-                          "Develop Emotional Resilience",
-                          "Improve Focus and Concentration",
-                          "Set Meaningful Goals",
-                          "Strengthen Motivation",
-                          "Handle Success and Failure"
-                        ].map((item, idx) => (
-                          <div key={idx} className="flex items-center gap-3 p-3.5 rounded-xl bg-white border border-slate-200/80 shadow-sm">
-                            <div className="w-8 h-8 rounded-lg bg-[#1746A2]/10 flex items-center justify-center text-[#1746A2] shrink-0">
-                              <CheckCircle2 className="w-4 h-4 text-[#FF735E]" />
-                            </div>
-                            <span className="text-sm font-semibold text-slate-800">{item}</span>
-                          </div>
-                        ))}
-                      </div>
-
-                      <div className="prose-flow prose-block-gap text-slate-700 text-base">
-                        <p>
-                          Your Role as a Parent Matters!
-                        </p>
-                        <p className="text-slate-600">
-                          A sports psychologist does not replace the role of a parent. Instead, they work alongside parents to create a supportive environment in which young athletes can grow, learn and thrive.
-                        </p>
-                      </div>
-
-                      {/* Highlight Statement */}
-                      <div className="p-6 rounded-2xl bg-white border border-slate-200 shadow-md prose-block-gap">
-                        <p className="prose-copy font-heading font-semibold text-lg text-[#1746A2] italic">
-                          "Dear Parents, give your child the mental advantage. Let us work together to strengthen their sporting journey."
-                        </p>
-                      </div>
-
-                      <div>
-                        <button 
-                          onClick={() => openBookingModal('Parent')}
-                          className="px-8 py-4 rounded-xl bg-[#FF735E] hover:bg-[#ff5d44] text-white font-semibold text-base shadow-lg shadow-[#FF735E]/25 transition-all transform hover:-translate-y-0.5 inline-flex items-center gap-2"
-                        >
-                          Book a Parent Consultation
-                          <ArrowRight className="w-4 h-4" />
-                        </button>
-                      </div>
-
-                    </div>
-
-                  </div>
-                </div>
-              </motion.div>
-            )}
-          </AnimatePresence>
-        </div>
-      </section>
-
-      {/* SECTION THREE — For Coaches */}
-      <section id="coaches" className={`bg-white relative overflow-hidden scroll-mt-20 transition-all duration-300 ${openSections.coaches ? 'py-12 sm:py-16' : 'py-12 sm:py-16'}`}>
-        {!openSections.coaches && <SectionSportsEmojis section="coaches" />}
-        <div className="max-w-7xl mx-auto px-6 relative z-10">
-          <button
-            type="button"
-            onClick={() => toggleSection('coaches')}
-            aria-expanded={openSections.coaches}
-            aria-controls="coaches-accordion-panel"
-            className={`w-full flex items-center justify-between gap-4 px-6 sm:px-8 py-5 sm:py-6 rounded-2xl border transition-all duration-300 text-left cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FF735E] focus-visible:ring-offset-2 ${
-              openSections.coaches
-                ? 'bg-[#1746A2] border-[#1746A2] text-white shadow-lg shadow-[#1746A2]/15'
-                : 'bg-[#F1F5FA] border-slate-200/90 text-[#1746A2] shadow-sm hover:border-[#4778D4] hover:shadow-md'
-            }`}
-          >
-            <div className="flex items-center gap-4">
-              <span className="w-1.5 h-8 sm:h-9 rounded-full bg-[#FF735E] shrink-0" aria-hidden="true" />
-              <span className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold tracking-wide">
-                FOR COACHES
-              </span>
-            </div>
-            <span
-              aria-hidden="true"
-              className={`w-10 h-10 sm:w-11 sm:h-11 rounded-xl flex items-center justify-center shrink-0 transition-colors duration-300 ${
-                openSections.coaches
-                  ? 'bg-[#FF735E] text-white'
-                  : 'bg-[#1746A2]/10 text-[#1746A2]'
-              }`}
-            >
-              <span className="relative w-4 h-4 block">
-                <span className="absolute inset-x-0 top-1/2 -translate-y-1/2 h-0.5 rounded-full bg-current" />
-                <span
-                  className={`absolute inset-y-0 left-1/2 -translate-x-1/2 w-0.5 rounded-full bg-current transition-all duration-300 ease-out ${
-                    openSections.coaches ? 'rotate-90 opacity-0 scale-y-0' : 'rotate-0 opacity-100 scale-y-100'
-                  }`}
-                />
-              </span>
-            </span>
-          </button>
-
-          <AnimatePresence initial={false}>
-            {openSections.coaches && (
-              <motion.div
-                id="coaches-accordion-panel"
-                key="coaches-content"
-                initial={{ height: 0, opacity: 0 }}
-                animate={{ height: 'auto', opacity: 1 }}
-                exit={{ height: 0, opacity: 0 }}
-                transition={{ duration: 0.45, ease: [0.22, 1, 0.36, 1] }}
-                className="overflow-hidden"
-              >
-                <div className="pt-6 sm:pt-8 pb-4">
-                  <div
-                    aria-hidden="true"
-                    className="pointer-events-none select-none flex items-center justify-between px-4 sm:px-10 pb-6 sm:pb-8"
-                  >
-                    <span
-                      role="presentation"
-                      style={{
-                        animationDuration: '3.9s',
-                        animationDelay: '0s',
-                        filter: 'saturate(1.35) brightness(1.15) drop-shadow(0 0 12px rgba(59, 130, 246, 0.65))',
-                      }}
-                      className="text-3xl sm:text-4xl lg:text-[42px] animate-sport-emoji-2 inline-block leading-none"
-                    >
-                      🏸
-                    </span>
-                    <span
-                      role="presentation"
-                      style={{
-                        animationDuration: '4.4s',
-                        animationDelay: '-1.1s',
-                        filter: 'saturate(1.35) brightness(1.15) drop-shadow(0 0 14px rgba(250, 204, 21, 0.7))',
-                      }}
-                      className="text-3xl sm:text-4xl lg:text-[42px] animate-sport-emoji-5 inline-block leading-none"
-                    >
-                      🏐
-                    </span>
-                    <span
-                      role="presentation"
-                      style={{
-                        animationDuration: '4.7s',
-                        animationDelay: '-2.3s',
-                        filter: 'saturate(1.35) brightness(1.15) drop-shadow(0 0 12px rgba(255, 115, 94, 0.68))',
-                      }}
-                      className="text-3xl sm:text-4xl lg:text-[42px] animate-sport-emoji-1 inline-block leading-none"
-                    >
-                      🏓
-                    </span>
-                  </div>
-
-                  <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
-                    
-                    {/* Left Content Column */}
-                    <div className="lg:col-span-7 flex flex-col">
-                      <div className="w-full rounded-xl bg-red-600 px-6 py-4 mb-4 shadow-md shadow-red-600/20">
-                        <h2 className="text-3xl sm:text-4xl font-heading font-bold text-white">
-                          COACHES – DEVELOP THE MIND BEHIND THE ATHLETE
-                        </h2>
-                      </div>
-                      <h3 className="text-xl sm:text-2xl font-heading font-semibold text-[#4778D4] mb-6">
-                        Great Coaching Builds Skills. Great Mental Preparation Builds Champions.
-                      </h3>
-
-                      <div className="prose-flow prose-block-gap text-slate-700 text-base">
-                        <p>
-                          As a coach, you invest countless hours in developing an athlete's technique, physical fitness, discipline and tactical abilities. But have you ever wondered what happens when an athlete has all the physical skills but struggles to deliver during competition?
-                        </p>
-                        <p>
-                          What happens when performance anxiety takes over, confidence drops after a setback, pressure becomes overwhelming or an athlete struggles to remain focused during crucial moments?
-                        </p>
-                        <p>
-                          The difference between knowing how to perform and actually performing under pressure often lies in the mind.
-                        </p>
-                        <p className="animate-gentle-text">
-                          This is where sports psychology makes a difference.
-                        </p>
-                        <p>
-                          As a Sports Psychologist, I work towards helping athletes develop the mental skills required to complement their physical and technical training. My aim is to work alongside coaches to create mentally stronger, more confident, focused and resilient athletes.
-                        </p>
-                        <p>
-                          Whether you coach boxing, athletics, football, cricket, swimming, badminton, tennis, table tennis, volleyball, basketball, combat sports or any other sporting discipline, mental preparation has an important role in performance.
-                        </p>
-                        <p>
-                          Every athlete is different. While some thrive under pressure, others struggle with self-doubt, fear of failure, performance anxiety or inconsistency.
-                        </p>
-                        <p className="font-medium text-[#1746A2]">
-                          Sports psychology can help address these challenges through structured psychological skills training.
-                        </p>
-                      </div>
-
-                      {/* Core Psychological Skills Grid */}
-                      <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 prose-block-gap">
-                        {[
-                          "Improve Focus and Concentration",
-                          "Build Confidence and Self-Belief",
-                          "Manage Competition Pressure",
-                          "Develop Resilience",
-                          "Strengthen Emotional Regulation",
-                          "Enhance Team Dynamics"
-                        ].map((skill, idx) => (
-                          <div key={idx} className="flex items-center gap-3 p-4 rounded-2xl bg-[#F1F5FA] border border-slate-200/80 hover:border-[#1746A2]/30 transition-all">
-                            <div className="w-8 h-8 rounded-lg bg-[#1746A2] text-white flex items-center justify-center font-heading font-bold text-sm shrink-0">
-                              0{idx + 1}
-                            </div>
-                            <h4 className="font-heading font-bold text-base text-[#1746A2]">{skill}</h4>
-                          </div>
-                        ))}
-                      </div>
-
-                      <div className="prose-flow prose-block-gap text-slate-700 text-base">
-                        <p>
-                          As a sports psychologist, I believe that coaches and sports psychologists can work together to create an environment where athletes feel supported both physically and psychologically.
-                        </p>
-                        <p>
-                          My role is to complement your coaching efforts by:
-                        </p>
-                      </div>
-
-                      {/* Complementing Coaching Efforts List */}
-                      <div className="space-y-3 prose-block-gap">
-                        {[
-                          "Understanding the psychological demands of your sport.",
-                          "Identifying the mental challenges affecting your athletes.",
-                          "Developing individual mental skills training programmes.",
-                          "Conducting group workshops for teams and training academies.",
-                          "Helping athletes prepare psychologically for competitions.",
-                          "Supporting athletes through performance slumps and challenging phases.",
-                          "Conducting interactive sessions for coaches on understanding the psychology of athletes."
-                        ].map((roleItem, idx) => (
-                          <div key={idx} className="flex items-start gap-3 p-3.5 rounded-xl bg-[#F1F5FA] border border-slate-200/80">
-                            <div className="w-7 h-7 rounded-lg bg-white flex items-center justify-center text-[#FF735E] shrink-0 shadow-sm mt-0.5">
-                              <CheckCircle2 className="w-4 h-4" />
-                            </div>
-                            <span className="text-sm sm:text-base text-slate-700 font-medium">{roleItem}</span>
-                          </div>
-                        ))}
-                      </div>
-
-                      <div className="prose-flow prose-block-gap text-slate-700 text-base">
-                        <p className="p-5 rounded-2xl bg-[#F1F5FA] border-l-4 border-[#1746A2] font-medium text-[#1746A2]">
-                          You develop the athlete's sporting abilities. I help strengthen the psychological skills that support those abilities. Together, we work towards holistic athlete development.
-                        </p>
-                        <p>
-                          My services can be explored through individual athlete consultations, team-based workshops, coach development sessions and online psychological skills training.
-                        </p>
-                        <p className="font-semibold text-[#1746A2]">
-                          Based in Goa, I welcome collaborations with coaches, academies and sporting organisations across India.
-                        </p>
-                      </div>
-
-                      <div>
-                        <button 
-                          onClick={() => openBookingModal('Coach')}
-                          className="px-8 py-4 rounded-xl bg-[#FF735E] hover:bg-[#ff5d44] text-white font-semibold text-base shadow-lg shadow-[#FF735E]/25 transition-all transform hover:-translate-y-0.5 inline-flex items-center gap-2"
-                        >
-                          Book a Coach Consultation
-                          <ArrowRight className="w-4 h-4" />
-                        </button>
-                      </div>
-                    </div>
-
-                    {/* Right Photo Column */}
-                    <div className="lg:col-span-5 lg:sticky lg:top-28">
-                      <div
-                        aria-hidden="true"
-                        className="pointer-events-none select-none flex items-center justify-start pl-4 sm:pl-6 mb-5"
-                      >
-                        <span
-                          role="presentation"
-                          style={{
-                            animationDuration: '4.1s',
-                            animationDelay: '-0.7s',
-                            filter: 'saturate(1.35) brightness(1.14) drop-shadow(0 0 12px rgba(16, 185, 129, 0.65))',
-                          }}
-                          className="text-3xl sm:text-4xl lg:text-[42px] animate-sport-emoji-3 inline-block leading-none"
-                        >
-                          🏑
-                        </span>
-                      </div>
-                      <div className="relative rounded-2xl overflow-hidden shadow-2xl border border-slate-200">
-                        <img 
-                          src="/assets/aistudio/1796204602163_72a7b894.png" 
-                          alt="Sports psychologist interacting with coaches" 
-                          className="w-full h-[520px] object-cover object-center"
-                          referrerPolicy="no-referrer"
-                        />
-                        <div className="absolute inset-0 bg-gradient-to-t from-[#1746A2]/60 via-transparent to-transparent pointer-events-none" />
-                        <div className="absolute bottom-6 left-6 right-6 text-white">
-                          <div className="text-xs font-semibold uppercase tracking-widest text-[#FF735E] mb-1">Coach Collaboration</div>
-                          <div className="text-xl font-heading font-bold">Building Stronger Teams Together</div>
-                        </div>
-                      </div>
-                      <div
-                        aria-hidden="true"
-                        className="pointer-events-none select-none flex items-center justify-end pr-4 sm:pr-6 mt-5"
-                      >
-                        <span
-                          role="presentation"
-                          style={{
-                            animationDuration: '5.0s',
-                            animationDelay: '-1.8s',
-                            filter: 'saturate(1.35) brightness(1.15) drop-shadow(0 0 12px rgba(249, 115, 22, 0.68))',
-                          }}
-                          className="text-3xl sm:text-4xl lg:text-[42px] animate-sport-emoji-4 inline-block leading-none"
-                        >
-                          🚴
-                        </span>
-                      </div>
-                    </div>
-
-                  </div>
-                </div>
-              </motion.div>
-            )}
-          </AnimatePresence>
-        </div>
-      </section>
-
-      {/* SECTION FOUR — For Athletes */}
+      {/* SECTION TWO — For Athletes */}
       <section id="athletes" className={`bg-[#F1F5FA] relative overflow-hidden scroll-mt-20 transition-all duration-300 ${openSections.athletes ? 'py-12 sm:py-16' : 'py-12 sm:py-16'}`}>
         {openSections.athletes && <AthleteWatermark />}
         {!openSections.athletes && <SectionSportsEmojis section="athletes" />}
@@ -1038,14 +548,33 @@ export default function App() {
                 transition={{ duration: 0.45, ease: [0.22, 1, 0.36, 1] }}
                 className="overflow-hidden"
               >
-                <div className="pt-10 sm:pt-12 pb-4">
-                  <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
+                <div className="pt-8 sm:pt-10 pb-4">
+                  <div className="w-full rounded-xl bg-red-600 px-6 py-4 mb-6 shadow-md shadow-red-600/20">
+                    <h2 className="text-3xl sm:text-4xl font-heading font-bold text-white">
+                      ATHLETES:
+                    </h2>
+                  </div>
+
+                  <div className="grid grid-cols-1 md:grid-cols-12 gap-10 lg:gap-16 items-start">
                     
                     {/* Left Photo Column */}
-                    <div className="lg:col-span-5 order-2 lg:order-1 lg:sticky lg:top-28">
+                    <div className="md:col-span-5 md:sticky md:top-28">
+                      <div className="relative rounded-2xl overflow-hidden shadow-2xl border border-slate-200">
+                        <img 
+                          src="/assets/aistudio/1796204573886_5baf3aeb.png" 
+                          alt="Sports psychologist working directly with athletes" 
+                          className="w-full h-[460px] lg:h-[520px] object-cover object-center"
+                          referrerPolicy="no-referrer"
+                        />
+                        <div className="absolute inset-0 bg-gradient-to-t from-[#1746A2]/60 via-transparent to-transparent pointer-events-none" />
+                        <div className="absolute bottom-6 left-6 right-6 text-white">
+                          <div className="text-xs font-semibold uppercase tracking-widest text-[#FF735E] mb-1">Athlete Development</div>
+                          <div className="text-xl font-heading font-bold">Your Greatest Performance Partner</div>
+                        </div>
+                      </div>
                       <div
                         aria-hidden="true"
-                        className="pointer-events-none select-none flex items-center justify-start pl-4 sm:pl-6 mb-5"
+                        className="pointer-events-none select-none flex items-center justify-end pr-4 sm:pr-6 mt-5"
                       >
                         <span
                           role="presentation"
@@ -1059,28 +588,10 @@ export default function App() {
                           🏃
                         </span>
                       </div>
-                      <div className="relative rounded-2xl overflow-hidden shadow-2xl border border-slate-200">
-                        <img 
-                          src="/assets/aistudio/1796204573886_5baf3aeb.png" 
-                          alt="Sports psychologist working directly with athletes" 
-                          className="w-full h-[520px] object-cover object-center"
-                          referrerPolicy="no-referrer"
-                        />
-                        <div className="absolute inset-0 bg-gradient-to-t from-[#1746A2]/60 via-transparent to-transparent pointer-events-none" />
-                        <div className="absolute bottom-6 left-6 right-6 text-white">
-                          <div className="text-xs font-semibold uppercase tracking-widest text-[#FF735E] mb-1">Athlete Development</div>
-                          <div className="text-xl font-heading font-bold">Your Greatest Performance Partner</div>
-                        </div>
-                      </div>
                     </div>
 
                     {/* Right Content Column */}
-                    <div className="lg:col-span-7 order-1 lg:order-2 flex flex-col">
-                      <div className="w-full rounded-xl bg-red-600 px-6 py-4 mb-4 shadow-md shadow-red-600/20">
-                        <h2 className="text-3xl sm:text-4xl font-heading font-bold text-white">
-                          ATHLETES:
-                        </h2>
-                      </div>
+                    <div className="md:col-span-7 flex flex-col">
                       <h3 className="text-xl sm:text-2xl font-heading font-semibold text-[#4778D4] mb-6">
                         Train Your Mind. Elevate Your Performance.
                       </h3>
@@ -1260,6 +771,488 @@ export default function App() {
                           <ArrowRight className="w-4 h-4" />
                         </button>
                       </div>
+                    </div>
+
+                  </div>
+                </div>
+              </motion.div>
+            )}
+          </AnimatePresence>
+        </div>
+      </section>
+
+      {/* SECTION THREE — For Coaches */}
+      <section id="coaches" className={`bg-white relative overflow-hidden scroll-mt-20 transition-all duration-300 ${openSections.coaches ? 'py-12 sm:py-16' : 'py-12 sm:py-16'}`}>
+        {!openSections.coaches && <SectionSportsEmojis section="coaches" />}
+        <div className="max-w-7xl mx-auto px-6 relative z-10">
+          <button
+            type="button"
+            onClick={() => toggleSection('coaches')}
+            aria-expanded={openSections.coaches}
+            aria-controls="coaches-accordion-panel"
+            className={`w-full flex items-center justify-between gap-4 px-6 sm:px-8 py-5 sm:py-6 rounded-2xl border transition-all duration-300 text-left cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FF735E] focus-visible:ring-offset-2 ${
+              openSections.coaches
+                ? 'bg-[#1746A2] border-[#1746A2] text-white shadow-lg shadow-[#1746A2]/15'
+                : 'bg-[#F1F5FA] border-slate-200/90 text-[#1746A2] shadow-sm hover:border-[#4778D4] hover:shadow-md'
+            }`}
+          >
+            <div className="flex items-center gap-4">
+              <span className="w-1.5 h-8 sm:h-9 rounded-full bg-[#FF735E] shrink-0" aria-hidden="true" />
+              <span className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold tracking-wide">
+                FOR COACHES
+              </span>
+            </div>
+            <span
+              aria-hidden="true"
+              className={`w-10 h-10 sm:w-11 sm:h-11 rounded-xl flex items-center justify-center shrink-0 transition-colors duration-300 ${
+                openSections.coaches
+                  ? 'bg-[#FF735E] text-white'
+                  : 'bg-[#1746A2]/10 text-[#1746A2]'
+              }`}
+            >
+              <span className="relative w-4 h-4 block">
+                <span className="absolute inset-x-0 top-1/2 -translate-y-1/2 h-0.5 rounded-full bg-current" />
+                <span
+                  className={`absolute inset-y-0 left-1/2 -translate-x-1/2 w-0.5 rounded-full bg-current transition-all duration-300 ease-out ${
+                    openSections.coaches ? 'rotate-90 opacity-0 scale-y-0' : 'rotate-0 opacity-100 scale-y-100'
+                  }`}
+                />
+              </span>
+            </span>
+          </button>
+
+          <AnimatePresence initial={false}>
+            {openSections.coaches && (
+              <motion.div
+                id="coaches-accordion-panel"
+                key="coaches-content"
+                initial={{ height: 0, opacity: 0 }}
+                animate={{ height: 'auto', opacity: 1 }}
+                exit={{ height: 0, opacity: 0 }}
+                transition={{ duration: 0.45, ease: [0.22, 1, 0.36, 1] }}
+                className="overflow-hidden"
+              >
+                <div className="pt-6 sm:pt-8 pb-4">
+                  <div
+                    aria-hidden="true"
+                    className="pointer-events-none select-none flex items-center justify-between px-4 sm:px-10 pb-6 sm:pb-8"
+                  >
+                    <span
+                      role="presentation"
+                      style={{
+                        animationDuration: '3.9s',
+                        animationDelay: '0s',
+                        filter: 'saturate(1.35) brightness(1.15) drop-shadow(0 0 12px rgba(59, 130, 246, 0.65))',
+                      }}
+                      className="text-3xl sm:text-4xl lg:text-[42px] animate-sport-emoji-2 inline-block leading-none"
+                    >
+                      🏸
+                    </span>
+                    <span
+                      role="presentation"
+                      style={{
+                        animationDuration: '4.4s',
+                        animationDelay: '-1.1s',
+                        filter: 'saturate(1.35) brightness(1.15) drop-shadow(0 0 14px rgba(250, 204, 21, 0.7))',
+                      }}
+                      className="text-3xl sm:text-4xl lg:text-[42px] animate-sport-emoji-5 inline-block leading-none"
+                    >
+                      🏐
+                    </span>
+                    <span
+                      role="presentation"
+                      style={{
+                        animationDuration: '4.7s',
+                        animationDelay: '-2.3s',
+                        filter: 'saturate(1.35) brightness(1.15) drop-shadow(0 0 12px rgba(255, 115, 94, 0.68))',
+                      }}
+                      className="text-3xl sm:text-4xl lg:text-[42px] animate-sport-emoji-1 inline-block leading-none"
+                    >
+                      🏓
+                    </span>
+                  </div>
+
+                  <div className="w-full rounded-xl bg-red-600 px-6 py-4 mb-6 shadow-md shadow-red-600/20">
+                    <h2 className="text-3xl sm:text-4xl font-heading font-bold text-white">
+                      COACHES – DEVELOP THE MIND BEHIND THE ATHLETE
+                    </h2>
+                  </div>
+
+                  <div className="grid grid-cols-1 md:grid-cols-12 gap-10 lg:gap-16 items-start">
+                    
+                    {/* Left Content Column */}
+                    <div className="md:col-span-7 order-2 md:order-1 flex flex-col">
+                      <h3 className="text-xl sm:text-2xl font-heading font-semibold text-[#4778D4] mb-6">
+                        Great Coaching Builds Skills. Great Mental Preparation Builds Champions.
+                      </h3>
+
+                      <div className="prose-flow prose-block-gap text-slate-700 text-base">
+                        <p>
+                          As a coach, you invest countless hours in developing an athlete's technique, physical fitness, discipline and tactical abilities. But have you ever wondered what happens when an athlete has all the physical skills but struggles to deliver during competition?
+                        </p>
+                        <p>
+                          What happens when performance anxiety takes over, confidence drops after a setback, pressure becomes overwhelming or an athlete struggles to remain focused during crucial moments?
+                        </p>
+                        <p>
+                          The difference between knowing how to perform and actually performing under pressure often lies in the mind.
+                        </p>
+                        <p className="animate-gentle-text">
+                          This is where sports psychology makes a difference.
+                        </p>
+                        <p>
+                          As a Sports Psychologist, I work towards helping athletes develop the mental skills required to complement their physical and technical training. My aim is to work alongside coaches to create mentally stronger, more confident, focused and resilient athletes.
+                        </p>
+                        <p>
+                          Whether you coach boxing, athletics, football, cricket, swimming, badminton, tennis, table tennis, volleyball, basketball, combat sports or any other sporting discipline, mental preparation has an important role in performance.
+                        </p>
+                        <p>
+                          Every athlete is different. While some thrive under pressure, others struggle with self-doubt, fear of failure, performance anxiety or inconsistency.
+                        </p>
+                        <p className="font-medium text-[#1746A2]">
+                          Sports psychology can help address these challenges through structured psychological skills training.
+                        </p>
+                      </div>
+
+                      {/* Core Psychological Skills Grid */}
+                      <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 prose-block-gap">
+                        {[
+                          "Improve Focus and Concentration",
+                          "Build Confidence and Self-Belief",
+                          "Manage Competition Pressure",
+                          "Develop Resilience",
+                          "Strengthen Emotional Regulation",
+                          "Enhance Team Dynamics"
+                        ].map((skill, idx) => (
+                          <div key={idx} className="flex items-center gap-3 p-4 rounded-2xl bg-[#F1F5FA] border border-slate-200/80 hover:border-[#1746A2]/30 transition-all">
+                            <div className="w-8 h-8 rounded-lg bg-[#1746A2] text-white flex items-center justify-center font-heading font-bold text-sm shrink-0">
+                              0{idx + 1}
+                            </div>
+                            <h4 className="font-heading font-bold text-base text-[#1746A2]">{skill}</h4>
+                          </div>
+                        ))}
+                      </div>
+
+                      <div className="prose-flow prose-block-gap text-slate-700 text-base">
+                        <p>
+                          As a sports psychologist, I believe that coaches and sports psychologists can work together to create an environment where athletes feel supported both physically and psychologically.
+                        </p>
+                        <p>
+                          My role is to complement your coaching efforts by:
+                        </p>
+                      </div>
+
+                      {/* Complementing Coaching Efforts List */}
+                      <div className="space-y-3 prose-block-gap">
+                        {[
+                          "Understanding the psychological demands of your sport.",
+                          "Identifying the mental challenges affecting your athletes.",
+                          "Developing individual mental skills training programmes.",
+                          "Conducting group workshops for teams and training academies.",
+                          "Helping athletes prepare psychologically for competitions.",
+                          "Supporting athletes through performance slumps and challenging phases.",
+                          "Conducting interactive sessions for coaches on understanding the psychology of athletes."
+                        ].map((roleItem, idx) => (
+                          <div key={idx} className="flex items-start gap-3 p-3.5 rounded-xl bg-[#F1F5FA] border border-slate-200/80">
+                            <div className="w-7 h-7 rounded-lg bg-white flex items-center justify-center text-[#FF735E] shrink-0 shadow-sm mt-0.5">
+                              <CheckCircle2 className="w-4 h-4" />
+                            </div>
+                            <span className="text-sm sm:text-base text-slate-700 font-medium">{roleItem}</span>
+                          </div>
+                        ))}
+                      </div>
+
+                      <div className="prose-flow prose-block-gap text-slate-700 text-base">
+                        <p className="p-5 rounded-2xl bg-[#F1F5FA] border-l-4 border-[#1746A2] font-medium text-[#1746A2]">
+                          You develop the athlete's sporting abilities. I help strengthen the psychological skills that support those abilities. Together, we work towards holistic athlete development.
+                        </p>
+                        <p>
+                          My services can be explored through individual athlete consultations, team-based workshops, coach development sessions and online psychological skills training.
+                        </p>
+                        <p className="font-semibold text-[#1746A2]">
+                          Based in Goa, I welcome collaborations with coaches, academies and sporting organisations across India.
+                        </p>
+                      </div>
+
+                      <div>
+                        <button 
+                          onClick={() => openBookingModal('Coach')}
+                          className="px-8 py-4 rounded-xl bg-[#FF735E] hover:bg-[#ff5d44] text-white font-semibold text-base shadow-lg shadow-[#FF735E]/25 transition-all transform hover:-translate-y-0.5 inline-flex items-center gap-2"
+                        >
+                          Book a Coach Consultation
+                          <ArrowRight className="w-4 h-4" />
+                        </button>
+                      </div>
+                    </div>
+
+                    {/* Right Photo Column */}
+                    <div className="md:col-span-5 order-1 md:order-2 md:sticky md:top-28">
+                      <div className="relative rounded-2xl overflow-hidden shadow-2xl border border-slate-200">
+                        <img 
+                          src="/assets/aistudio/1796204602163_72a7b894.png" 
+                          alt="Sports psychologist interacting with coaches" 
+                          className="w-full h-[460px] lg:h-[520px] object-cover object-center"
+                          referrerPolicy="no-referrer"
+                        />
+                        <div className="absolute inset-0 bg-gradient-to-t from-[#1746A2]/60 via-transparent to-transparent pointer-events-none" />
+                        <div className="absolute bottom-6 left-6 right-6 text-white">
+                          <div className="text-xs font-semibold uppercase tracking-widest text-[#FF735E] mb-1">Coach Collaboration</div>
+                          <div className="text-xl font-heading font-bold">Building Stronger Teams Together</div>
+                        </div>
+                      </div>
+                      <div
+                        aria-hidden="true"
+                        className="pointer-events-none select-none flex items-center justify-between px-4 sm:px-6 mt-5"
+                      >
+                        <span
+                          role="presentation"
+                          style={{
+                            animationDuration: '4.1s',
+                            animationDelay: '-0.7s',
+                            filter: 'saturate(1.35) brightness(1.14) drop-shadow(0 0 12px rgba(16, 185, 129, 0.65))',
+                          }}
+                          className="text-3xl sm:text-4xl lg:text-[42px] animate-sport-emoji-3 inline-block leading-none"
+                        >
+                          🏑
+                        </span>
+                        <span
+                          role="presentation"
+                          style={{
+                            animationDuration: '5.0s',
+                            animationDelay: '-1.8s',
+                            filter: 'saturate(1.35) brightness(1.15) drop-shadow(0 0 12px rgba(249, 115, 22, 0.68))',
+                          }}
+                          className="text-3xl sm:text-4xl lg:text-[42px] animate-sport-emoji-4 inline-block leading-none"
+                        >
+                          🚴
+                        </span>
+                      </div>
+                    </div>
+
+                  </div>
+                </div>
+              </motion.div>
+            )}
+          </AnimatePresence>
+        </div>
+      </section>
+
+      {/* SECTION FOUR — For Parents */}
+      <section id="parents" className={`bg-[#F1F5FA] relative overflow-hidden scroll-mt-20 transition-all duration-300 ${openSections.parents ? 'py-12 sm:py-16' : 'py-12 sm:py-16'}`}>
+        {!openSections.parents && <SectionSportsEmojis section="parents" />}
+        <div className="max-w-7xl mx-auto px-6 relative z-10">
+          <button
+            type="button"
+            onClick={() => toggleSection('parents')}
+            aria-expanded={openSections.parents}
+            aria-controls="parents-accordion-panel"
+            className={`w-full flex items-center justify-between gap-4 px-6 sm:px-8 py-5 sm:py-6 rounded-2xl border transition-all duration-300 text-left cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FF735E] focus-visible:ring-offset-2 ${
+              openSections.parents
+                ? 'bg-[#1746A2] border-[#1746A2] text-white shadow-lg shadow-[#1746A2]/15'
+                : 'bg-white border-slate-200/90 text-[#1746A2] shadow-sm hover:border-[#4778D4] hover:shadow-md'
+            }`}
+          >
+            <div className="flex items-center gap-4">
+              <span className="w-1.5 h-8 sm:h-9 rounded-full bg-[#FF735E] shrink-0" aria-hidden="true" />
+              <span className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold tracking-wide">
+                FOR PARENTS
+              </span>
+            </div>
+            <span
+              aria-hidden="true"
+              className={`w-10 h-10 sm:w-11 sm:h-11 rounded-xl flex items-center justify-center shrink-0 transition-colors duration-300 ${
+                openSections.parents
+                  ? 'bg-[#FF735E] text-white'
+                  : 'bg-[#1746A2]/10 text-[#1746A2]'
+              }`}
+            >
+              <span className="relative w-4 h-4 block">
+                <span className="absolute inset-x-0 top-1/2 -translate-y-1/2 h-0.5 rounded-full bg-current" />
+                <span
+                  className={`absolute inset-y-0 left-1/2 -translate-x-1/2 w-0.5 rounded-full bg-current transition-all duration-300 ease-out ${
+                    openSections.parents ? 'rotate-90 opacity-0 scale-y-0' : 'rotate-0 opacity-100 scale-y-100'
+                  }`}
+                />
+              </span>
+            </span>
+          </button>
+
+          <AnimatePresence initial={false}>
+            {openSections.parents && (
+              <motion.div
+                id="parents-accordion-panel"
+                key="parents-content"
+                initial={{ height: 0, opacity: 0 }}
+                animate={{ height: 'auto', opacity: 1 }}
+                exit={{ height: 0, opacity: 0 }}
+                transition={{ duration: 0.45, ease: [0.22, 1, 0.36, 1] }}
+                className="overflow-hidden"
+              >
+                <div className="pt-6 sm:pt-8 pb-4">
+                  <div
+                    aria-hidden="true"
+                    className="pointer-events-none select-none flex items-center justify-between px-4 sm:px-10 pb-6 sm:pb-8"
+                  >
+                    <span
+                      role="presentation"
+                      style={{
+                        animationDuration: '3.8s',
+                        animationDelay: '0s',
+                        filter: 'saturate(1.35) brightness(1.15) drop-shadow(0 0 12px rgba(255, 115, 94, 0.65))',
+                      }}
+                      className="text-3xl sm:text-4xl lg:text-[42px] animate-sport-emoji-1 inline-block leading-none"
+                    >
+                      🏏
+                    </span>
+                    <span
+                      role="presentation"
+                      style={{
+                        animationDuration: '4.3s',
+                        animationDelay: '-1.2s',
+                        filter: 'saturate(1.35) brightness(1.15) drop-shadow(0 0 14px rgba(250, 204, 21, 0.7))',
+                      }}
+                      className="text-3xl sm:text-4xl lg:text-[42px] animate-sport-emoji-2 inline-block leading-none"
+                    >
+                      🏆
+                    </span>
+                    <span
+                      role="presentation"
+                      style={{
+                        animationDuration: '4.6s',
+                        animationDelay: '-2.4s',
+                        filter: 'saturate(1.3) brightness(1.15) drop-shadow(0 0 12px rgba(71, 120, 212, 0.65))',
+                      }}
+                      className="text-3xl sm:text-4xl lg:text-[42px] animate-sport-emoji-3 inline-block leading-none"
+                    >
+                      ⚽
+                    </span>
+                  </div>
+
+                  <div className="w-full rounded-xl bg-red-600 px-6 py-4 mb-6 shadow-md shadow-red-600/20">
+                    <div className="text-xs font-semibold tracking-wider text-white/90 uppercase mb-1">
+                      Parent Partnership
+                    </div>
+                    <h2 className="text-3xl sm:text-4xl font-heading font-bold text-white">
+                      Parents
+                    </h2>
+                  </div>
+
+                  <div className="grid grid-cols-1 md:grid-cols-12 gap-10 lg:gap-16 items-start">
+                    
+                    {/* Left Photo Column */}
+                    <div className="md:col-span-5 md:sticky md:top-28">
+                      <div className="relative rounded-2xl overflow-hidden shadow-2xl border border-slate-200">
+                        <img 
+                          src="/assets/aistudio/1796204515532_e3f095b4.png" 
+                          alt="Sports psychologist discussing with parents" 
+                          className="w-full h-[460px] lg:h-[480px] object-cover object-center"
+                          referrerPolicy="no-referrer"
+                        />
+                        <div className="absolute inset-0 bg-gradient-to-t from-[#1746A2]/50 via-transparent to-transparent pointer-events-none" />
+                        <div className="absolute bottom-6 left-6 right-6 text-white">
+                          <div className="text-xs font-semibold uppercase tracking-widest text-[#FF735E] mb-1">Family Support System</div>
+                          <div className="text-xl font-heading font-bold">Working Alongside Parents</div>
+                        </div>
+                      </div>
+                      <div
+                        aria-hidden="true"
+                        className="pointer-events-none select-none flex items-center justify-between px-4 sm:px-6 mt-5"
+                      >
+                        <span
+                          role="presentation"
+                          style={{
+                            animationDuration: '4.1s',
+                            animationDelay: '-0.8s',
+                            filter: 'saturate(1.35) brightness(1.14) drop-shadow(0 0 12px rgba(249, 115, 22, 0.68))',
+                          }}
+                          className="text-3xl sm:text-4xl lg:text-[42px] animate-sport-emoji-4 inline-block leading-none"
+                        >
+                          🏀
+                        </span>
+                        <span
+                          role="presentation"
+                          style={{
+                            animationDuration: '4.9s',
+                            animationDelay: '-1.9s',
+                            filter: 'saturate(1.35) brightness(1.15) drop-shadow(0 0 12px rgba(132, 204, 22, 0.68))',
+                          }}
+                          className="text-3xl sm:text-4xl lg:text-[42px] animate-sport-emoji-5 inline-block leading-none"
+                        >
+                          🎾
+                        </span>
+                      </div>
+                    </div>
+
+                    {/* Right Content Column */}
+                    <div className="md:col-span-7 flex flex-col">
+
+                      <div className="prose-flow prose-block-gap text-slate-700 text-base">
+                        <p>
+                          "Every athlete has a parent who dreams, encourages, sacrifices and hopes to see their child succeed. But have you ever wondered what goes on in your child's mind while they pursue their sporting dreams?
+                        </p>
+                        <p>
+                          As parents, you are your child's first support system. Your encouragement, understanding and approach towards sport can have a lasting influence on how your child experiences their sporting journey.
+                        </p>
+                        <p className="text-slate-600">
+                          However, young athletes often face challenges that may not always be visible — performance anxiety, fear of failure, self-doubt, pressure to win, disappointment after a loss and the constant expectation to perform.
+                        </p>
+                        <p>
+                          This is where a Sports Psychologist plays an important role."
+                        </p>
+                      </div>
+
+                      <h3 className="prose-copy font-sans font-normal tracking-normal text-slate-600 text-base prose-heading-gap">
+                        Why Does Your Child Need a Sports Psychologist?
+                      </h3>
+                      <p className="prose-copy text-slate-600 text-sm prose-block-gap">
+                        A sports psychologist helps young athletes develop the mental skills required to perform at their best while maintaining a healthy relationship with sport.
+                      </p>
+
+                      {/* Icon-based bullet points grid */}
+                      <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 prose-block-gap">
+                        {[
+                          "Build Confidence",
+                          "Manage Performance Pressure",
+                          "Develop Emotional Resilience",
+                          "Improve Focus and Concentration",
+                          "Set Meaningful Goals",
+                          "Strengthen Motivation",
+                          "Handle Success and Failure"
+                        ].map((item, idx) => (
+                          <div key={idx} className="flex items-center gap-3 p-3.5 rounded-xl bg-white border border-slate-200/80 shadow-sm">
+                            <div className="w-8 h-8 rounded-lg bg-[#1746A2]/10 flex items-center justify-center text-[#1746A2] shrink-0">
+                              <CheckCircle2 className="w-4 h-4 text-[#FF735E]" />
+                            </div>
+                            <span className="text-sm font-semibold text-slate-800">{item}</span>
+                          </div>
+                        ))}
+                      </div>
+
+                      <div className="prose-flow prose-block-gap text-slate-700 text-base">
+                        <p>
+                          Your Role as a Parent Matters!
+                        </p>
+                        <p className="text-slate-600">
+                          A sports psychologist does not replace the role of a parent. Instead, they work alongside parents to create a supportive environment in which young athletes can grow, learn and thrive.
+                        </p>
+                      </div>
+
+                      {/* Highlight Statement */}
+                      <div className="p-6 rounded-2xl bg-white border border-slate-200 shadow-md prose-block-gap">
+                        <p className="prose-copy font-heading font-semibold text-lg text-[#1746A2] italic">
+                          "Dear Parents, give your child the mental advantage. Let us work together to strengthen their sporting journey."
+                        </p>
+                      </div>
+
+                      <div>
+                        <button 
+                          onClick={() => openBookingModal('Parent')}
+                          className="px-8 py-4 rounded-xl bg-[#FF735E] hover:bg-[#ff5d44] text-white font-semibold text-base shadow-lg shadow-[#FF735E]/25 transition-all transform hover:-translate-y-0.5 inline-flex items-center gap-2"
+                        >
+                          Book a Parent Consultation
+                          <ArrowRight className="w-4 h-4" />
+                        </button>
+                      </div>
+
                     </div>
 
                   </div>
