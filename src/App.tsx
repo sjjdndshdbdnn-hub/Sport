@@ -225,9 +225,9 @@ export default function App() {
           {/* Zone 2: Navigation Links */}
           <nav className="hidden lg:flex items-center gap-7 text-sm font-semibold text-slate-700">
             <a href="#founder" className="hover:text-[#1746A2] transition-colors whitespace-nowrap shrink-0">Founder</a>
-            <a href="#parents" className="hover:text-[#1746A2] transition-colors whitespace-nowrap shrink-0">Parents</a>
-            <a href="#coaches" className="hover:text-[#1746A2] transition-colors whitespace-nowrap shrink-0">Coaches</a>
             <a href="#athletes" className="hover:text-[#1746A2] transition-colors whitespace-nowrap shrink-0">Athletes</a>
+            <a href="#coaches" className="hover:text-[#1746A2] transition-colors whitespace-nowrap shrink-0">Coaches</a>
+            <a href="#parents" className="hover:text-[#1746A2] transition-colors whitespace-nowrap shrink-0">Parents</a>
             <a href="#testimonials" className="hover:text-[#1746A2] transition-colors whitespace-nowrap shrink-0">Testimonials</a>
           </nav>
 
@@ -262,11 +262,11 @@ export default function App() {
               Founder
             </a>
             <a 
-              href="#parents" 
+              href="#athletes" 
               onClick={() => setMobileMenuOpen(false)}
               className="text-base font-medium text-slate-700 hover:text-[#1746A2] py-2 border-b border-slate-100"
             >
-              Parents
+              Athletes
             </a>
             <a 
               href="#coaches" 
@@ -276,11 +276,11 @@ export default function App() {
               Coaches
             </a>
             <a 
-              href="#athletes" 
+              href="#parents" 
               onClick={() => setMobileMenuOpen(false)}
               className="text-base font-medium text-slate-700 hover:text-[#1746A2] py-2 border-b border-slate-100"
             >
-              Athletes
+              Parents
             </a>
             <a 
               href="#testimonials" 
@@ -391,18 +391,18 @@ export default function App() {
             </div>
 
             {/* Trust Indicators */}
-            <div className="mt-12 pt-8 border-t border-slate-200/80 grid grid-cols-3 gap-6 w-full">
-              <div>
-                <div className="text-2xl font-heading font-bold text-[#1746A2]">1-on-1</div>
-                <div className="text-xs text-slate-500 font-medium">Specialized Sessions</div>
+            <div className="mt-12 pt-8 border-t border-slate-200/80 grid grid-cols-1 sm:grid-cols-2 gap-5 sm:gap-6 w-full">
+              <div className="p-5 rounded-xl bg-white/80 border border-slate-200/80 shadow-sm hover:border-[#4778D4]/50 hover:shadow-md hover:-translate-y-0.5 transition-all duration-200 ease-out">
+                <div className="text-2xl font-heading font-bold text-[#1746A2] mb-1.5">1-on-1</div>
+                <p className="text-sm text-slate-600 leading-relaxed m-0">
+                  Specialised sessions for individual athletes across all sports.
+                </p>
               </div>
-              <div>
-                <div className="text-2xl font-heading font-bold text-[#1746A2]">Multi-Sport</div>
-                <div className="text-xs text-slate-500 font-medium">Boxing, Volleyball & More</div>
-              </div>
-              <div>
-                <div className="text-2xl font-heading font-bold text-[#1746A2]">Holistic</div>
-                <div className="text-xs text-slate-500 font-medium">Athletes, Coaches & Parents</div>
+              <div className="p-5 rounded-xl bg-white/80 border border-slate-200/80 shadow-sm hover:border-[#4778D4]/50 hover:shadow-md hover:-translate-y-0.5 transition-all duration-200 ease-out">
+                <div className="text-2xl font-heading font-bold text-[#1746A2] mb-1.5">Multi-Sport</div>
+                <p className="text-sm text-slate-600 leading-relaxed m-0">
+                  Specialised sessions for team sports.
+                </p>
               </div>
             </div>
           </div>
@@ -550,14 +550,14 @@ export default function App() {
                 <div className="pt-8 sm:pt-10 pb-4">
                   <div className="w-full rounded-xl bg-red-600 px-6 py-4 mb-6 shadow-md shadow-red-600/20">
                     <h2 className="text-3xl sm:text-4xl font-heading font-bold text-white">
-                      ATHLETES:
+                      ATHLETES
                     </h2>
                   </div>
 
                   <div className="grid grid-cols-1 md:grid-cols-12 gap-10 lg:gap-16 items-start">
                     
                     {/* Left Photo Column */}
-                    <div className="md:col-span-5 md:sticky md:top-28">
+                    <div className="md:col-span-5 flex flex-col gap-6">
                       <div className="relative rounded-2xl overflow-hidden shadow-2xl border border-slate-200">
                         <img 
                           src="/assets/aistudio/1796204573886_5baf3aeb.png" 
@@ -571,9 +571,46 @@ export default function App() {
                           <div className="text-xl font-heading font-bold">Your Greatest Performance Partner</div>
                         </div>
                       </div>
+
+                      <div className="relative rounded-2xl overflow-hidden shadow-xl border border-slate-200">
+                        <img 
+                          src="/assets/aistudio/file_00000000041c8211b03d10171aef77ae_296ad195.png" 
+                          alt="Fencer competing at the Goa Fencing Championship" 
+                          className="w-full aspect-[4/3] object-cover object-center"
+                          referrerPolicy="no-referrer"
+                        />
+                      </div>
+
+                      <div className="relative rounded-2xl overflow-hidden shadow-xl border border-slate-200">
+                        <img 
+                          src="/assets/aistudio/file_00000000d84c8211bb0d012175f377e1_b3ecce9e.png" 
+                          alt="Focused young boxer in red ring gear preparing for a bout" 
+                          className="w-full aspect-square object-cover object-top"
+                          referrerPolicy="no-referrer"
+                        />
+                      </div>
+
+                      <div className="relative rounded-2xl overflow-hidden shadow-xl border border-slate-200">
+                        <img 
+                          src="/assets/aistudio/1796661928015_60eea30d.png" 
+                          alt="Football player holding a match ball on a stadium pitch" 
+                          className="w-full aspect-[16/9] object-cover object-top"
+                          referrerPolicy="no-referrer"
+                        />
+                      </div>
+
+                      <div className="relative rounded-2xl overflow-hidden shadow-xl border border-slate-200">
+                        <img 
+                          src="/assets/aistudio/1796661921331_e730a280.png" 
+                          alt="Cricket batsman playing a shot during a match" 
+                          className="w-full aspect-[16/9] object-cover object-center"
+                          referrerPolicy="no-referrer"
+                        />
+                      </div>
+
                       <div
                         aria-hidden="true"
-                        className="pointer-events-none select-none flex items-center justify-between px-2 sm:px-4 mt-5"
+                        className="pointer-events-none select-none flex items-center justify-between px-2 sm:px-4"
                       >
                         <span
                           role="presentation"
@@ -1157,25 +1194,25 @@ export default function App() {
                     {/* Right Content Column */}
                     <div className="md:col-span-7 flex flex-col">
 
-                      <div className="prose-flow prose-block-gap text-slate-700">
-                        <p>
+                      <div className="prose-flow prose-gap-bottom text-slate-700">
+                        <p className="text-base font-normal leading-[1.6]">
                           "Every athlete has a parent who dreams, encourages, sacrifices and hopes to see their child succeed. But have you ever wondered what goes on in your child's mind while they pursue their sporting dreams?
                         </p>
-                        <p>
+                        <p className="text-base font-normal leading-[1.6]">
                           As parents, you are your child's first support system. Your encouragement, understanding and approach towards sport can have a lasting influence on how your child experiences their sporting journey.
                         </p>
-                        <p>
+                        <p className="text-base font-normal leading-[1.6]">
                           However, young athletes often face challenges that may not always be visible — performance anxiety, fear of failure, self-doubt, pressure to win, disappointment after a loss and the constant expectation to perform.
                         </p>
-                        <p>
+                        <p className="text-base font-normal leading-[1.6]">
                           This is where a Sports Psychologist plays an important role."
                         </p>
                       </div>
 
-                      <p className="font-sans text-sm font-normal leading-[1.6] tracking-normal text-slate-700 prose-gap-bottom">
+                      <p className="font-sans text-[15px] font-normal leading-[1.6] tracking-normal text-slate-700 prose-gap-bottom">
                         Why Does Your Child Need a Sports Psychologist?
                       </p>
-                      <p className="prose-copy text-slate-700 prose-block-gap">
+                      <p className="prose-copy font-sans text-base font-normal leading-[1.6] tracking-normal text-slate-700 prose-block-gap">
                         A sports psychologist helps young athletes develop the mental skills required to perform at their best while maintaining a healthy relationship with sport.
                       </p>
 
@@ -1200,10 +1237,10 @@ export default function App() {
                       </div>
 
                       <div className="prose-flow prose-block-gap text-slate-700">
-                        <p>
+                        <p className="text-base font-normal leading-[1.6]">
                           Your Role as a Parent Matters!
                         </p>
-                        <p>
+                        <p className="text-base font-normal leading-[1.6]">
                           A sports psychologist does not replace the role of a parent. Instead, they work alongside parents to create a supportive environment in which young athletes can grow, learn and thrive.
                         </p>
                       </div>
