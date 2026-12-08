@@ -300,7 +300,7 @@ export default function App() {
       </header>
 
       {/* Hero Section */}
-      <section className="relative overflow-hidden bg-gradient-to-b from-[#F1F5FA] to-white pt-4 sm:pt-6 pb-20 lg:pb-28">
+      <section className="relative overflow-hidden bg-gradient-to-b from-[#F1F5FA] to-white pt-4 sm:pt-6 pb-6 lg:pb-8">
         {/* Subtle background watermarks */}
         <div className="absolute top-10 left-10 w-96 h-96 rounded-full bg-[#1746A2]/5 blur-3xl pointer-events-none" />
         <div className="absolute bottom-10 right-10 w-96 h-96 rounded-full bg-[#FF735E]/5 blur-3xl pointer-events-none" />
@@ -410,7 +410,7 @@ export default function App() {
       </section>
 
       {/* SECTION ONE — About the Founder */}
-      <section id="founder" className="py-24 bg-white relative overflow-hidden">
+      <section id="founder" className="pt-6 pb-24 bg-white relative overflow-hidden">
         {/* Subtle background sports watermark outlines */}
         <div className="absolute -right-20 top-20 w-96 h-96 opacity-5 pointer-events-none flex items-center justify-center">
           <Activity className="w-full h-full text-[#1746A2]" />
@@ -453,7 +453,7 @@ export default function App() {
                   I conduct individual one-on-one sports psychology sessions with athletes across various disciplines, including boxing, beach volleyball, table tennis and athletics, helping them develop essential mental skills such as confidence, focus, motivation, resilience and emotional regulation.
                 </p>
                 <p>
-                  Beyond individual athlete development, I have also conducted group sessions for parents and coaches across Goa, emphasising the importance of mental well-being, positive sporting environments and the role of support systems in an athlete's development.
+                  Beyond individual athlete development, I also conduct group sessions for parents and coaches across Goa, emphasising the importance of mental well-being, positive sporting environments and the role of support systems in an athlete's development.
                 </p>
                 <p className="font-medium text-[#1746A2]">
                   My philosophy is simple: Physical training prepares the body, but mental training prepares the athlete to make the most of every opportunity.
@@ -574,9 +574,9 @@ export default function App() {
 
                       <div className="relative rounded-2xl overflow-hidden shadow-xl border border-slate-200">
                         <img 
-                          src="/assets/aistudio/file_00000000041c8211b03d10171aef77ae_296ad195.png" 
-                          alt="Fencer competing at the Goa Fencing Championship" 
-                          className="w-full aspect-[4/3] object-cover object-center"
+                          src="/assets/aistudio/file_00000000799c8211b68164e7a84b274c_f8c890c4.png" 
+                          alt="Focused young fencer in silver lamé holding foil on the piste" 
+                          className="w-full aspect-[4/5] object-cover object-top"
                           referrerPolicy="no-referrer"
                         />
                       </div>
@@ -997,7 +997,7 @@ export default function App() {
                     </div>
 
                     {/* Right Photo Column */}
-                    <div className="md:col-span-5 order-1 md:order-2 md:sticky md:top-28">
+                    <div className="md:col-span-5 order-1 md:order-2 flex flex-col gap-6">
                       <div className="relative rounded-2xl overflow-hidden shadow-2xl border border-slate-200">
                         <img 
                           src="/assets/aistudio/1796204602163_72a7b894.png" 
@@ -1011,9 +1011,37 @@ export default function App() {
                           <div className="text-xl font-heading font-bold">Building Stronger Teams Together</div>
                         </div>
                       </div>
+
+                      <div className="relative rounded-2xl overflow-hidden shadow-xl border border-slate-200">
+                        <img 
+                          src="/assets/aistudio/1796746462034_a69eba2a.png" 
+                          alt="Competitive swimmer performing freestyle stroke in a lap pool" 
+                          className="w-full aspect-[4/5] object-cover object-center"
+                          referrerPolicy="no-referrer"
+                        />
+                      </div>
+
+                      <div className="relative rounded-2xl overflow-hidden shadow-xl border border-slate-200">
+                        <img 
+                          src="/assets/aistudio/file_00000000c4ac8211a7e730c20d9547c9_e938a3a0.png" 
+                          alt="Focused chess player studying the board during a tournament match" 
+                          className="w-full aspect-[4/5] object-cover object-top"
+                          referrerPolicy="no-referrer"
+                        />
+                      </div>
+
+                      <div className="relative rounded-2xl overflow-hidden shadow-xl border border-slate-200">
+                        <img 
+                          src="/assets/aistudio/file_00000000fffc8211aada7148c81a2ceb_e1404fac.png" 
+                          alt="Tennis player tossing the ball up in preparation for a serve" 
+                          className="w-full aspect-[4/5] object-cover object-top"
+                          referrerPolicy="no-referrer"
+                        />
+                      </div>
+
                       <div
                         aria-hidden="true"
-                        className="pointer-events-none select-none flex items-center justify-between px-4 sm:px-6 mt-5"
+                        className="pointer-events-none select-none flex items-center justify-between px-4 sm:px-6"
                       >
                         <span
                           role="presentation"
@@ -1148,7 +1176,7 @@ export default function App() {
                   <div className="grid grid-cols-1 md:grid-cols-12 gap-10 lg:gap-16 items-start">
                     
                     {/* Left Photo Column */}
-                    <div className="md:col-span-5 md:sticky md:top-28">
+                    <div className="md:col-span-5 flex flex-col gap-6">
                       <div className="relative rounded-2xl overflow-hidden shadow-2xl border border-slate-200">
                         <img 
                           src="/assets/aistudio/1796204515532_e3f095b4.png" 
@@ -1162,9 +1190,37 @@ export default function App() {
                           <div className="text-xl font-heading font-bold">Working Alongside Parents</div>
                         </div>
                       </div>
+
+                      <div className="relative rounded-2xl overflow-hidden shadow-xl border border-slate-200">
+                        <img 
+                          src="/assets/aistudio/1796746781833_74d5593a.png" 
+                          alt="Young volleyball athlete spiking the ball at the net during a match" 
+                          className="w-full aspect-[4/5] object-cover object-top"
+                          referrerPolicy="no-referrer"
+                        />
+                      </div>
+
+                      <div className="relative rounded-2xl overflow-hidden shadow-xl border border-slate-200">
+                        <img 
+                          src="/assets/aistudio/1796746685826_0334bcf2.png" 
+                          alt="Badminton player jumping high to play an overhead smash on court" 
+                          className="w-full aspect-[4/5] object-cover object-top"
+                          referrerPolicy="no-referrer"
+                        />
+                      </div>
+
+                      <div className="relative rounded-2xl overflow-hidden shadow-xl border border-slate-200">
+                        <img 
+                          src="/assets/aistudio/1796746805067_153015d4.png" 
+                          alt="Focused archer drawing a recurve bow while aiming at the target" 
+                          className="w-full aspect-[4/5] object-cover object-top"
+                          referrerPolicy="no-referrer"
+                        />
+                      </div>
+
                       <div
                         aria-hidden="true"
-                        className="pointer-events-none select-none flex items-center justify-between px-4 sm:px-6 mt-5"
+                        className="pointer-events-none select-none flex items-center justify-between px-4 sm:px-6"
                       >
                         <span
                           role="presentation"
