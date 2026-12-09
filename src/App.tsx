@@ -1202,8 +1202,8 @@ export default function App() {
 
                       <div className="relative rounded-2xl overflow-hidden shadow-xl border border-slate-200">
                         <img 
-                          src="/assets/aistudio/1796746685826_0334bcf2.png" 
-                          alt="Badminton player jumping high to play an overhead smash on court" 
+                          src="/assets/aistudio/IMG-20261209-WA0001_a261d145.jpg" 
+                          alt="Female badminton player hitting a shuttlecock during a match" 
                           className="w-full aspect-[4/5] object-cover object-top"
                           referrerPolicy="no-referrer"
                         />
@@ -1211,8 +1211,8 @@ export default function App() {
 
                       <div className="relative rounded-2xl overflow-hidden shadow-xl border border-slate-200">
                         <img 
-                          src="/assets/aistudio/1796746805067_153015d4.png" 
-                          alt="Focused archer drawing a recurve bow while aiming at the target" 
+                          src="/assets/aistudio/IMG-20261209-WA0002_7b11ed7f.jpg" 
+                          alt="Focused female archer drawing a recurve bow while aiming at a target" 
                           className="w-full aspect-[4/5] object-cover object-top"
                           referrerPolicy="no-referrer"
                         />
