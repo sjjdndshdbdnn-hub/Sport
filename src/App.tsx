@@ -574,8 +574,8 @@ export default function App() {
 
                       <div className="relative rounded-2xl overflow-hidden shadow-xl border border-slate-200">
                         <img 
-                          src="/assets/aistudio/file_00000000799c8211b68164e7a84b274c_f8c890c4.png" 
-                          alt="Focused young fencer in silver lamé holding foil on the piste" 
+                          src="/assets/aistudio/1796889814078_18e5ceec.png" 
+                          alt="Competitive fencer lifting mask on the piste with foil at the ready" 
                           className="w-full aspect-[4/5] object-cover object-top"
                           referrerPolicy="no-referrer"
                         />
@@ -592,9 +592,9 @@ export default function App() {
 
                       <div className="relative rounded-2xl overflow-hidden shadow-xl border border-slate-200">
                         <img 
-                          src="/assets/aistudio/1796661928015_60eea30d.png" 
-                          alt="Football player holding a match ball on a stadium pitch" 
-                          className="w-full aspect-[16/9] object-cover object-top"
+                          src="/assets/aistudio/file_00000000970c8211bfa3f84a095bd795_d92b4686.png" 
+                          alt="Female football player dribbling a ball on the pitch" 
+                          className="w-full aspect-[4/3] object-cover object-top"
                           referrerPolicy="no-referrer"
                         />
                       </div>
@@ -1023,17 +1023,17 @@ export default function App() {
 
                       <div className="relative rounded-2xl overflow-hidden shadow-xl border border-slate-200">
                         <img 
-                          src="/assets/aistudio/file_00000000c4ac8211a7e730c20d9547c9_e938a3a0.png" 
-                          alt="Focused chess player studying the board during a tournament match" 
-                          className="w-full aspect-[4/5] object-cover object-top"
+                          src="/assets/aistudio/file_00000000fd248211ac6c4e24f42edb27_bb4984c1.png" 
+                          alt="Focused chess player studying the board next to a tournament clock" 
+                          className="w-full aspect-[4/3] object-cover object-center"
                           referrerPolicy="no-referrer"
                         />
                       </div>
 
                       <div className="relative rounded-2xl overflow-hidden shadow-xl border border-slate-200">
                         <img 
-                          src="/assets/aistudio/file_00000000fffc8211aada7148c81a2ceb_e1404fac.png" 
-                          alt="Tennis player tossing the ball up in preparation for a serve" 
+                          src="/assets/aistudio/IMG-20261209-WA0000_56e07844.jpg" 
+                          alt="Female tennis player preparing a two-handed backhand on court" 
                           className="w-full aspect-[4/5] object-cover object-top"
                           referrerPolicy="no-referrer"
                         />
