@@ -316,6 +316,9 @@ export default function App() {
             <img 
               src="/assets/aistudio/IMG-20261207-WA0000_f841f58e.jpg" 
               alt="Athletes running together outdoors during endurance training" 
+              loading="eager"
+              decoding="async"
+              fetchPriority="high"
               className="w-full aspect-[16/9] max-h-[640px] object-cover object-[center_65%] group-hover:scale-[1.02] transition-transform duration-700"
               referrerPolicy="no-referrer"
             />
@@ -478,6 +481,8 @@ export default function App() {
                   <img 
                     src="/assets/aistudio/IMG-20261205-WA0004_c27c8ba7.jpg" 
                     alt="Riabelle Joan Fernandes, Founder and Sports Psychologist in professional office" 
+                    loading="lazy"
+                    decoding="async"
                     className="w-full h-[520px] object-cover object-top"
                     referrerPolicy="no-referrer"
                   />
@@ -562,6 +567,8 @@ export default function App() {
                         <img 
                           src="/assets/aistudio/1796204573886_5baf3aeb.png" 
                           alt="Sports psychologist working directly with athletes" 
+                          loading="lazy"
+                          decoding="async"
                           className="w-full h-[460px] lg:h-[520px] object-cover object-center"
                           referrerPolicy="no-referrer"
                         />
@@ -576,6 +583,8 @@ export default function App() {
                         <img 
                           src="/assets/aistudio/1796889814078_18e5ceec.png" 
                           alt="Competitive fencer lifting mask on the piste with foil at the ready" 
+                          loading="lazy"
+                          decoding="async"
                           className="w-full aspect-[4/5] object-cover object-top"
                           referrerPolicy="no-referrer"
                         />
@@ -585,6 +594,8 @@ export default function App() {
                         <img 
                           src="/assets/aistudio/file_00000000d84c8211bb0d012175f377e1_b3ecce9e.png" 
                           alt="Focused young boxer in red ring gear preparing for a bout" 
+                          loading="lazy"
+                          decoding="async"
                           className="w-full aspect-square object-cover object-top"
                           referrerPolicy="no-referrer"
                         />
@@ -594,6 +605,8 @@ export default function App() {
                         <img 
                           src="/assets/aistudio/file_00000000970c8211bfa3f84a095bd795_d92b4686.png" 
                           alt="Female football player dribbling a ball on the pitch" 
+                          loading="lazy"
+                          decoding="async"
                           className="w-full aspect-[4/3] object-cover object-top"
                           referrerPolicy="no-referrer"
                         />
@@ -603,6 +616,8 @@ export default function App() {
                         <img 
                           src="/assets/aistudio/1796661921331_e730a280.png" 
                           alt="Cricket batsman playing a shot during a match" 
+                          loading="lazy"
+                          decoding="async"
                           className="w-full aspect-[16/9] object-cover object-center"
                           referrerPolicy="no-referrer"
                         />
@@ -1002,6 +1017,8 @@ export default function App() {
                         <img 
                           src="/assets/aistudio/1796204602163_72a7b894.png" 
                           alt="Sports psychologist interacting with coaches" 
+                          loading="lazy"
+                          decoding="async"
                           className="w-full h-[460px] lg:h-[520px] object-cover object-center"
                           referrerPolicy="no-referrer"
                         />
@@ -1016,6 +1033,8 @@ export default function App() {
                         <img 
                           src="/assets/aistudio/1796746462034_a69eba2a.png" 
                           alt="Competitive swimmer performing freestyle stroke in a lap pool" 
+                          loading="lazy"
+                          decoding="async"
                           className="w-full aspect-[4/5] object-cover object-center"
                           referrerPolicy="no-referrer"
                         />
@@ -1025,6 +1044,8 @@ export default function App() {
                         <img 
                           src="/assets/aistudio/file_00000000fd248211ac6c4e24f42edb27_bb4984c1.png" 
                           alt="Focused chess player studying the board next to a tournament clock" 
+                          loading="lazy"
+                          decoding="async"
                           className="w-full aspect-[4/3] object-cover object-center"
                           referrerPolicy="no-referrer"
                         />
@@ -1034,6 +1055,8 @@ export default function App() {
                         <img 
                           src="/assets/aistudio/IMG-20261209-WA0000_56e07844.jpg" 
                           alt="Female tennis player preparing a two-handed backhand on court" 
+                          loading="lazy"
+                          decoding="async"
                           className="w-full aspect-[4/5] object-cover object-top"
                           referrerPolicy="no-referrer"
                         />
@@ -1181,6 +1204,8 @@ export default function App() {
                         <img 
                           src="/assets/aistudio/1796204515532_e3f095b4.png" 
                           alt="Sports psychologist discussing with parents" 
+                          loading="lazy"
+                          decoding="async"
                           className="w-full h-[460px] lg:h-[480px] object-cover object-center"
                           referrerPolicy="no-referrer"
                         />
@@ -1195,6 +1220,8 @@ export default function App() {
                         <img 
                           src="/assets/aistudio/1796746781833_74d5593a.png" 
                           alt="Young volleyball athlete spiking the ball at the net during a match" 
+                          loading="lazy"
+                          decoding="async"
                           className="w-full aspect-[4/5] object-cover object-top"
                           referrerPolicy="no-referrer"
                         />
@@ -1204,6 +1231,8 @@ export default function App() {
                         <img 
                           src="/assets/aistudio/IMG-20261209-WA0001_a261d145.jpg" 
                           alt="Female badminton player hitting a shuttlecock during a match" 
+                          loading="lazy"
+                          decoding="async"
                           className="w-full aspect-[4/5] object-cover object-top"
                           referrerPolicy="no-referrer"
                         />
@@ -1213,6 +1242,8 @@ export default function App() {
                         <img 
                           src="/assets/aistudio/IMG-20261209-WA0002_7b11ed7f.jpg" 
                           alt="Focused female archer drawing a recurve bow while aiming at a target" 
+                          loading="lazy"
+                          decoding="async"
                           className="w-full aspect-[4/5] object-cover object-top"
                           referrerPolicy="no-referrer"
                         />
