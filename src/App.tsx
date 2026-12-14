@@ -477,20 +477,36 @@ export default function App() {
             {/* Right Photo Column */}
             <div className="lg:col-span-5">
               <div className="sticky top-28">
-                <div className="relative rounded-2xl overflow-hidden shadow-2xl border border-slate-200">
-                  <img 
-                    src="/assets/aistudio/IMG-20261205-WA0004_c27c8ba7.jpg" 
-                    alt="Riabelle Joan Fernandes, Founder and Sports Psychologist in professional office" 
-                    loading="lazy"
-                    decoding="async"
-                    className="w-full h-[520px] object-cover object-top"
-                    referrerPolicy="no-referrer"
-                  />
-                  <div className="absolute inset-0 bg-gradient-to-t from-[#1746A2]/60 via-transparent to-transparent pointer-events-none" />
-                  <div className="absolute bottom-6 left-6 right-6 text-white">
+                <div className="rounded-2xl overflow-hidden shadow-2xl border border-slate-200 bg-[#1746A2]">
+                  <div className="relative">
+                    <img 
+                      src="/assets/aistudio/IMG-20261205-WA0004_c27c8ba7.jpg" 
+                      alt="Riabelle Joan Fernandes, Founder and Sports Psychologist in professional office" 
+                      loading="lazy"
+                      decoding="async"
+                      className="w-full h-[460px] lg:h-[500px] object-cover object-top"
+                      referrerPolicy="no-referrer"
+                    />
+                    <div className="absolute inset-x-0 bottom-0 h-20 bg-gradient-to-t from-[#1746A2] to-transparent pointer-events-none" />
+                  </div>
+                  <div className="px-6 pb-6 pt-1 text-white">
                     <div className="text-2xl font-heading font-bold">Riabelle Joan Fernandes</div>
-                    <div className="text-sm font-semibold text-white/95 mt-0.5">Sports Psychologist & Founder</div>
-                    <div className="text-xs text-white/80 mt-1">Empowering elite athletes across Goa & beyond</div>
+                    <div className="text-sm font-semibold text-[#FF735E] mt-0.5">Sports Psychologist & Founder</div>
+                    <ul className="mt-3 space-y-2 text-sm leading-relaxed text-white/95 border-t border-white/15 pt-3">
+                      <li className="flex items-start gap-2">
+                        <span className="w-1.5 h-1.5 rounded-full bg-[#FF735E] mt-2 shrink-0" aria-hidden="true" />
+                        <span>MA Psychology - Goa University</span>
+                      </li>
+                      <li className="flex items-start gap-2">
+                        <span className="w-1.5 h-1.5 rounded-full bg-[#FF735E] mt-2 shrink-0" aria-hidden="true" />
+                        <span>Diploma in Sports Psychology - Laxmibai National Institute of Physical Education ( LNIPE ), Gwalior</span>
+                      </li>
+                      <li className="flex items-start gap-2">
+                        <span className="w-1.5 h-1.5 rounded-full bg-[#FF735E] mt-2 shrink-0" aria-hidden="true" />
+                        <span>NPTEL Online Certification in Sports Psychology from IIT Madras as a topper with a consolidated score of 99%</span>
+                      </li>
+                    </ul>
+                    <div className="text-xs text-white/80 mt-3">Empowering elite athletes across Goa & beyond</div>
                   </div>
                 </div>
               </div>
