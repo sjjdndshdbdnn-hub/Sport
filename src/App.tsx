@@ -6,7 +6,7 @@
 import React, { useState } from 'react';
 import { AnimatePresence, motion } from 'motion/react';
 import { 
-  Menu, X, ArrowRight, CheckCircle2, Award, Users, Shield, 
+  EllipsisVertical, X, ArrowRight, CheckCircle2, Award, Users, Shield, 
   Calendar, Phone, Mail, Instagram, MapPin, Sparkles, ChevronRight, 
   Heart, Target, Zap, Activity, Brain, Compass, MessageSquare, ExternalLink
 } from 'lucide-react';
@@ -246,7 +246,7 @@ export default function App() {
               className="lg:hidden p-2 rounded-lg text-slate-700 hover:bg-slate-100 transition-colors"
               aria-label="Toggle menu"
             >
-              {mobileMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
+              {mobileMenuOpen ? <X className="w-6 h-6" /> : <EllipsisVertical className="w-6 h-6" />}
             </button>
           </div>
         </div>
