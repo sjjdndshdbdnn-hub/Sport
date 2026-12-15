@@ -319,7 +319,7 @@ export default function App() {
               loading="eager"
               decoding="async"
               fetchPriority="high"
-              className="w-full aspect-[16/9] max-h-[640px] object-cover object-[center_65%] group-hover:scale-[1.02] transition-transform duration-700"
+              className="w-full min-h-[260px] sm:min-h-0 aspect-[4/3] sm:aspect-[16/9] max-h-[640px] object-cover object-[center_65%] group-hover:scale-[1.02] transition-transform duration-700"
               referrerPolicy="no-referrer"
             />
             <div className="absolute inset-0 bg-gradient-to-t from-[#1746A2]/40 via-transparent to-transparent pointer-events-none" />
