@@ -325,17 +325,17 @@ export default function App() {
             <div className="absolute inset-0 bg-gradient-to-t from-[#1746A2]/40 via-transparent to-transparent pointer-events-none" />
             
             {/* Floating Badge */}
-            <div className="absolute bottom-3 sm:bottom-6 left-3 sm:left-6 right-3 sm:right-6 p-3 sm:p-4 rounded-xl bg-white/90 backdrop-blur-md border border-white/20 shadow-lg flex items-center justify-between">
-              <div className="flex items-center gap-3">
-                <div className="w-9 h-9 sm:w-10 sm:h-10 rounded-lg bg-[#FF735E]/15 flex items-center justify-center text-[#FF735E] shrink-0">
-                  <Zap className="w-4 h-4 sm:w-5 sm:h-5" />
+            <div className="absolute bottom-2 sm:bottom-5 left-2 sm:left-5 right-auto max-w-[calc(100%-1rem)] sm:max-w-md px-2 py-1.5 sm:px-3.5 sm:py-2.5 rounded-lg sm:rounded-xl bg-white/92 backdrop-blur-md border border-white/25 shadow-lg flex items-center justify-between gap-2 sm:gap-4">
+              <div className="flex items-center gap-1.5 sm:gap-3 min-w-0">
+                <div className="w-6 h-6 sm:w-9 sm:h-9 rounded-md sm:rounded-lg bg-[#FF735E]/15 flex items-center justify-center text-[#FF735E] shrink-0">
+                  <Zap className="w-3 h-3 sm:w-4 sm:h-4" />
                 </div>
-                <div>
-                  <div className="text-xs sm:text-sm font-bold text-slate-900">Mental Strength & Growth</div>
-                  <div className="text-[11px] sm:text-xs text-slate-600">Composure under pressure & focus</div>
+                <div className="min-w-0">
+                  <div className="text-[10px] sm:text-sm font-bold text-slate-900 leading-tight truncate">Mental Strength & Growth</div>
+                  <div className="text-[9px] sm:text-xs text-slate-600 leading-tight truncate mt-0.5">Composure under pressure & focus</div>
                 </div>
               </div>
-              <div className="hidden sm:block text-xs font-bold text-[#1746A2] px-3 py-1.5 rounded-lg bg-[#1746A2]/10">
+              <div className="hidden sm:block text-[11px] font-bold text-[#1746A2] px-2.5 py-1 rounded-lg bg-[#1746A2]/10 shrink-0">
                 FORTE Method
               </div>
             </div>
